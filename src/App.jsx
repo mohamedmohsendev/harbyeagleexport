@@ -50,8 +50,18 @@ function App() {
         // Set direction based on language
         const dir = i18n.language === 'ar' ? 'rtl' : 'ltr';
         setDirection(dir);
-        document.documentElement.setAttribute('dir', dir);
-        document.documentElement.setAttribute('lang', i18n.language);
+
+        // Force immediate application of direction
+        const html = document.documentElement;
+        html.setAttribute('dir', dir);
+        html.setAttribute('lang', i18n.language);
+        html.style.direction = dir;
+
+        // Ensure body also has correct direction
+        document.body.style.direction = dir;
+
+        // Force a reflow to ensure styles are applied
+        void html.offsetHeight;
     }, [i18n.language]);
 
     // Check if current route is admin signin (don't show header/footer)

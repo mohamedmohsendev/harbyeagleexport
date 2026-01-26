@@ -13,6 +13,9 @@
 
   body {
     @apply font-rubik bg-white text-gray-900;
+    overflow-x: hidden;
+    width: 100%;
+    min-height: 100vh;
   }
 
   [dir="rtl"] {
