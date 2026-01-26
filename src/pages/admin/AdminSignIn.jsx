@@ -241,15 +241,17 @@ const AdminSignIn = () => {
                     transition={{ delay: 0.7 }}
                     className="text-center mt-8"
                 >
-                    <a
+                    <motion.a
                         href="/"
-                        className="text-gray-400 hover:text-yellow-400 transition-colors inline-flex items-center space-x-2 rtl:space-x-reverse group"
+                        whileHover={{ scale: 1.05 }}
+                        whileTap={{ scale: 0.95 }}
+                        className="inline-flex items-center space-x-2 rtl:space-x-reverse px-6 py-3 bg-white/5 border border-white/20 rounded-xl text-gray-300 hover:text-yellow-400 hover:border-yellow-400/50 hover:bg-white/10 transition-all group"
                     >
                         <svg className="w-5 h-5 group-hover:-translate-x-1 rtl:group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 19l-7-7m0 0l7-7m-7 7h18" />
                         </svg>
-                        <span>{t('admin.signin.backToHome')}</span>
-                    </a>
+                        <span className="font-medium">{t('admin.signin.backToHome')}</span>
+                    </motion.a>
                 </motion.div>
             </motion.div>
         </div>
