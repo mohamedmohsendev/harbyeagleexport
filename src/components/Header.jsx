@@ -57,30 +57,35 @@ const Header = () => {
     ];
 
     const handleNavClick = (e, link) => {
-        e.preventDefault();
+        // Close mobile menu first
         setIsMobileMenuOpen(false);
 
-        // If we're on home page and clicking a section link, smooth scroll
+        // For home page sections, use smooth scroll
         if (isHomePage && link.section) {
+            e.preventDefault();
             const element = document.querySelector(link.section);
             if (element) {
                 element.scrollIntoView({ behavior: 'smooth' });
             }
+            return;
         }
-        // If clicking home or contact from another page, navigate then scroll
-        else if (link.key === 'home' || link.key === 'contact') {
-            navigate(link.href);
-            if (link.section && link.section !== '#home') {
-                setTimeout(() => {
-                    const element = document.querySelector(link.section);
-                    if (element) {
-                        element.scrollIntoView({ behavior: 'smooth' });
-                    }
-                }, 100);
-            }
+
+        // For contact link from other pages, navigate to home then scroll
+        if (!isHomePage && link.key === 'contact') {
+            e.preventDefault();
+            navigate('/');
+            setTimeout(() => {
+                const element = document.querySelector(link.section);
+                if (element) {
+                    element.scrollIntoView({ behavior: 'smooth' });
+                }
+            }, 300);
+            return;
         }
-        // Otherwise navigate to the page
-        else {
+
+        // For other links, let React Router handle navigation
+        if (link.href !== '/') {
+            e.preventDefault();
             navigate(link.href);
         }
     };
@@ -141,8 +146,8 @@ const Header = () => {
                             whileHover={{ scale: 1.05 }}
                             whileTap={{ scale: 0.98 }}
                             className={`group relative flex items-center space-x-4 rtl:space-x-reverse px-5 py-3 rounded-2xl transition-all duration-300 ${isScrolled
-                                    ? 'bg-gradient-to-r from-yellow-50 to-yellow-100 dark:from-yellow-900/20 dark:to-yellow-800/20 shadow-md hover:shadow-xl'
-                                    : 'bg-white/10 backdrop-blur-md hover:bg-white/20 shadow-lg hover:shadow-2xl'
+                                ? 'bg-gradient-to-r from-yellow-50 to-yellow-100 dark:from-yellow-900/20 dark:to-yellow-800/20 shadow-md hover:shadow-xl'
+                                : 'bg-white/10 backdrop-blur-md hover:bg-white/20 shadow-lg hover:shadow-2xl'
                                 }`}
                         >
                             {/* Animated Phone Icon */}
@@ -167,8 +172,8 @@ const Header = () => {
                                     {t('contact.callLabel')}
                                 </p>
                                 <p className={`text-lg font-bold tracking-wide ${isScrolled
-                                        ? 'text-transparent bg-clip-text bg-gradient-to-r from-yellow-600 to-yellow-700 dark:from-yellow-400 dark:to-yellow-500'
-                                        : 'text-white'
+                                    ? 'text-transparent bg-clip-text bg-gradient-to-r from-yellow-600 to-yellow-700 dark:from-yellow-400 dark:to-yellow-500'
+                                    : 'text-white'
                                     } group-hover:scale-105 transition-transform inline-block`}
                                     style={{ fontFamily: 'Oswald, sans-serif', direction: 'ltr' }}
                                 >
