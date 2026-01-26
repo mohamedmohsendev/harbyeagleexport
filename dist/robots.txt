@@ -1,0 +1,13 @@
+# robots.txt for Harby Eagle Export
+# https://www.harbyeagleexport.com
+
+User-agent: *
+Allow: /
+
+# Disallow admin pages
+Disallow: /admin
+Disallow: /admin-signin
+Disallow: /api/
+
+# Sitemap location
+Sitemap: https://www.harbyeagleexport.com/sitemap.xml
