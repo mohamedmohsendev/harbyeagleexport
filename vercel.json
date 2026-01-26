@@ -36,6 +36,10 @@
         {
             "source": "/api/visits/stats",
             "destination": "/api/visits?action=stats"
+        },
+        {
+            "source": "/(.*)",
+            "destination": "/index.html"
         }
     ],
     "headers": [
