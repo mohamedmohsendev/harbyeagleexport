@@ -181,7 +181,7 @@ const AdminSignIn = () => {
                                     value={formData.password}
                                     onChange={handleChange}
                                     required
-                                    className="w-full pl-12 rtl:pl-4 rtl:pr-12 pr-12 rtl:pr-4 rtl:pl-12 py-4 bg-white/5 border border-white/10 rounded-xl text-white placeholder-gray-400 focus:outline-none focus:border-yellow-500 focus:ring-2 focus:ring-yellow-500/50 focus:bg-white/10 transition-all"
+                                    className="w-full pl-12 rtl:pl-12 pr-12 rtl:pr-12 py-4 bg-white/5 border border-white/10 rounded-xl text-white placeholder-gray-400 focus:outline-none focus:border-yellow-500 focus:ring-2 focus:ring-yellow-500/50 focus:bg-white/10 transition-all"
                                     placeholder="••••••••"
                                 />
                                 <button
