@@ -7,7 +7,7 @@ let pool = null;
 export function getPool() {
     if (!pool) {
         pool = new Pool({
-            connectionString: process.env.VITE_DATABASE_URL,
+            connectionString: process.env.DATABASE_URL || process.env.VITE_DATABASE_URL,
             ssl: {
                 rejectUnauthorized: false
             },
