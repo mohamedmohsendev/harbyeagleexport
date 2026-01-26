@@ -200,7 +200,7 @@ const Footer = () => {
                                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
                                 </svg>
                                 <a href="https://maps.app.goo.gl/iC2VXedjCaGFfERb6?g_st=iwb" target="_blank" rel="noopener noreferrer" className="hover:text-yellow-400 transition-colors">
-                                    Cairo, Egypt
+                                    Damietta, مدينة دمياط الجديدة، كفر سعد، محافظة دمياط 8035301
                                 </a>
                             </li>
                         </ul>
