@@ -1,0 +1,27 @@
+# Dependencies
+node_modules
+npm-debug.log
+
+# Development files
+.env.local
+.env.development
+
+# Old server directory (not needed for serverless)
+server
+
+# Database scripts (run separately)
+scripts/setup-database.js
+
+# Development assets
+readme-images
+
+# IDE
+.vscode
+.idea
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build artifacts (handled by Vercel)
+dist

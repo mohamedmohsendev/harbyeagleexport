@@ -1,0 +1,1460 @@
+﻿{
+    "nav": {
+        "home": "Home",
+        "about": "About Us",
+        "services": "Services",
+        "products": "Products",
+        "contact": "Contact Us"
+    },
+    "hero": {
+        "title": "Harby Eagle",
+        "subtitle": "To Every Direction",
+        "description": "Your trusted partner in shipping and export - We provide comprehensive shipping solutions by air, sea and land",
+        "cta": "Explore Services"
+    },
+    "about": {
+        "subtitle": "Why Choose Us",
+        "title": "We are a Professional Logistics and Shipping Agency",
+        "description": "Harby Eagle is one of the leading companies in the field of export and shipping (sea, air and land). In addition to customs clearance for all incoming and outgoing shipments. The company is also distinguished by having a large fleet of vehicles covering all areas of the republic.",
+        "points": [
+            "Beyond logistics, we move the world and revolutionize business",
+            "Logistics through innovation, dedication and technology",
+            "We pride ourselves on serving our customers safely and passionately",
+            "Imagine what we can see easily",
+            "Quality never goes out of style - Safety, Quality, Professionalism",
+            "Quality shows in every step we take"
+        ],
+        "cta": "Learn More"
+    },
+    "services": {
+        "subtitle": "All Services",
+        "title": "Trusted for Our Services",
+        "description": "We offer a wide range of shipping and transport services to meet all your logistics needs",
+        "airFreight": {
+            "title": "Air Freight",
+            "description": "Our goal is to optimize your supply chain to provide you with the best service",
+            "cta": "View Details"
+        },
+        "roadFreight": {
+            "title": "Road Freight",
+            "description": "Reliable and efficient road transport services for all types of cargo",
+            "cta": "View Details"
+        },
+        "oceanFreight": {
+            "title": "Ocean Freight",
+            "description": "Cost-effective and secure sea freight solutions for large shipments",
+            "cta": "View Details"
+        },
+        "railFreight": {
+            "title": "Product Export",
+            "description": "Professional export services for agricultural and industrial products worldwide",
+            "cta": "View Details"
+        },
+        "customsClearance": {
+            "title": "Customs Clearance",
+            "description": "Smooth and fast customs procedures for all types of shipments",
+            "cta": "View Details"
+        },
+        "domesticTransport": {
+            "title": "Domestic Transport",
+            "description": "Reliable domestic transport services within cities and provinces",
+            "cta": "View Details"
+        }
+    },
+    "features": {
+        "subtitle": "Estimation",
+        "title": "Has a wide range of solutions",
+        "description": "We provide comprehensive logistics solutions to meet all your needs",
+        "cta": "Read More",
+        "solutions": {
+            "title": "Solutions and specialized",
+            "description": "Our aim is to optimize and improve your supply chain so that we can give you the best service"
+        },
+        "network": {
+            "title": "Comprehensive Local Coverage",
+            "description": "We cover all areas of the republic through our large fleet of vehicles"
+        },
+        "support": {
+            "title": "24/7 Customer Support",
+            "description": "Support team available around the clock to serve you in all languages"
+        }
+    },
+    "products": {
+        "subtitle": "Our Products",
+        "title": "Exported Products",
+        "description": "We export a wide range of high-quality agricultural and food products",
+        "categories": {
+            "freshCrops": "Fresh & Frozen Crops",
+            "vegetables": "Vegetables & Fruits",
+            "foodProducts": "Food Products",
+            "alfalfa": "Alfalfa Hay",
+            "charcoal": "Charcoal",
+            "furniture": "Furniture",
+            "legumes": "Legumes"
+        },
+        "viewAll": "View All",
+        "readMore": "Read More"
+    },
+    "blog": {
+        "subtitle": "Our Blog",
+        "title": "Recent news & events",
+        "description": "Follow the latest news and updates in the world of shipping and export",
+        "readMore": "Read More"
+    },
+    "contact": {
+        "title": "Contact Us",
+        "subtitle": "Get in Touch",
+        "description": "We are here to help. Contact us today",
+        "phone": "Phone",
+        "email": "Email",
+        "address": "Address",
+        "form": {
+            "name": "Name",
+            "email": "Email",
+            "phone": "Phone Number",
+            "message": "Message",
+            "submit": "Send Message",
+            "successMessage": "Message sent successfully! We will contact you soon.",
+            "errorMessage": "Failed to send message. Please try again."
+        },
+        "callLabel": "Free Call",
+        "callNumber": "01205580247"
+    },
+    "footer": {
+        "description": "Your trusted partner in shipping and export",
+        "quickLinks": "Quick Links",
+        "services": "Services",
+        "products": "Products",
+        "followUs": "Follow Us",
+        "copyright": "© 2026 Harpy Eagle. All Rights Reserved.",
+        "privacyPolicy": "Privacy Policy",
+        "termsOfService": "Terms of Service",
+        "newsletter": {
+            "title": "Subscribe for offers and news",
+            "placeholder": "Enter your email",
+            "button": "Subscribe"
+        }
+    },
+    "common": {
+        "loading": "Loading...",
+        "error": "An error occurred",
+        "success": "Success",
+        "viewDetails": "View Details",
+        "learnMore": "Learn More",
+        "getStarted": "Get Started",
+        "contactUs": "Contact Us"
+    },
+    "privacy": {
+        "title": "Privacy Policy",
+        "subtitle": "Protecting Your Data",
+        "description": "We are committed to protecting your privacy and personal data",
+        "lastUpdated": "Last Updated",
+        "updateDate": "January 2026",
+        "dataCollection": {
+            "title": "Data Collection",
+            "content": [
+                "We collect information you provide directly when using our services.",
+                "We may collect information about how you use our website and services."
+            ]
+        },
+        "dataUsage": {
+            "title": "Data Usage",
+            "content": [
+                "We use your data to provide and improve our services.",
+                "We may use your information to communicate with you about our services."
+            ]
+        },
+        "cookies": {
+            "title": "Cookies",
+            "content": [
+                "We use cookies to enhance your experience on our website.",
+                "You can control cookies through your browser settings."
+            ]
+        },
+        "thirdParty": {
+            "title": "Third Parties",
+            "content": [
+                "We may share your information with trusted service providers.",
+                "We will not sell your personal data to third parties."
+            ]
+        },
+        "userRights": {
+            "title": "Your Rights",
+            "content": [
+                "You have the right to access and correct your personal data.",
+                "You can request deletion of your data at any time."
+            ]
+        },
+        "contact": {
+            "title": "Contact Us",
+            "content": [
+                "If you have any questions about our privacy policy, please contact us."
+            ]
+        },
+        "questions": "Have Questions?",
+        "questionsText": "If you have any inquiries about our privacy policy, feel free to contact us."
+    },
+    "terms": {
+        "title": "Terms of Service",
+        "subtitle": "Terms and Conditions",
+        "description": "Please read these terms carefully before using our services",
+        "lastUpdated": "Last Updated",
+        "updateDate": "January 2026",
+        "acceptance": {
+            "title": "Acceptance of Terms",
+            "content": [
+                "By accessing and using this service, you accept and agree to be bound by the terms and provision of this agreement."
+            ]
+        },
+        "services": {
+            "title": "Use of Services",
+            "content": [
+                "You may use our services only as permitted by law.",
+                "You agree not to misuse our services or help anyone else to do so."
+            ]
+        },
+        "liability": {
+            "title": "Limitation of Liability",
+            "content": [
+                "We provide our services 'as is' without warranties of any kind.",
+                "We are not liable for any indirect, incidental, or consequential damages."
+            ]
+        },
+        "modification": {
+            "title": "Modification of Terms",
+            "content": [
+                "We reserve the right to modify these terms at any time.",
+                "Continued use of our services after changes constitutes acceptance of modified terms."
+            ]
+        },
+        "termination": {
+            "title": "Termination",
+            "content": [
+                "We may terminate or suspend access to our service immediately, without prior notice or liability."
+            ]
+        },
+        "contact": {
+            "title": "Contact Us",
+            "content": [
+                "If you have any questions about these Terms, please contact us."
+            ]
+        },
+        "questions": "Have Questions?",
+        "questionsText": "If you have any inquiries about our terms of service, feel free to contact us."
+    },
+    "aboutPage": {
+        "title": "About Us",
+        "subtitle": "Get to Know Us",
+        "description": "Leading shipping and export company since 2014",
+        "mission": {
+            "title": "Our Mission",
+            "content": "To provide world-class shipping and logistics solutions while maintaining the highest standards of quality, safety, and customer satisfaction."
+        },
+        "vision": {
+            "title": "Our Vision",
+            "content": "To be the leading logistics partner in the Middle East, recognized for innovation, reliability, and excellence in service delivery."
+        },
+        "values": {
+            "title": "Our Values",
+            "reliability": {
+                "title": "Reliability",
+                "desc": "We deliver on our promises, every time"
+            },
+            "innovation": {
+                "title": "Innovation",
+                "desc": "Constantly improving our services through technology"
+            },
+            "integrity": {
+                "title": "Integrity",
+                "desc": "Transparent and honest in all our dealings"
+            },
+            "excellence": {
+                "title": "Excellence",
+                "desc": "Striving for perfection in everything we do"
+            }
+        },
+        "stats": {
+            "experience": {
+                "value": "10+",
+                "label": "Years of Experience"
+            },
+            "countries": {
+                "value": "50+",
+                "label": "Countries Served"
+            },
+            "clients": {
+                "value": "1000+",
+                "label": "Happy Clients"
+            },
+            "shipments": {
+                "value": "10000+",
+                "label": "Successful Shipments"
+            }
+        }
+    },
+    "servicesPage": {
+        "title": "Our Services",
+        "subtitle": "Comprehensive Solutions",
+        "description": "We provide a complete range of shipping and transport services",
+        "whyChoose": {
+            "title": "Why Choose Us",
+            "reason1": {
+                "title": "Fast Delivery",
+                "desc": "We guarantee your shipments arrive on time"
+            },
+            "reason2": {
+                "title": "High Security",
+                "desc": "We maintain the safety of your goods throughout the journey"
+            },
+            "reason3": {
+                "title": "Competitive Prices",
+                "desc": "We offer the best prices in the market"
+            }
+        }
+    },
+    "productsPage": {
+        "title": "Our Products",
+        "subtitle": "High Quality Products",
+        "description": "We export a wide range of agricultural and food products",
+        "noProducts": "No products in this category"
+    },
+    "serviceDetail": {
+        "subtitle": "Our Premium Services",
+        "overview": {
+            "title": "Overview"
+        },
+        "features": {
+            "title": "Key Features"
+        },
+        "process": {
+            "title": "How We Work"
+        },
+        "faq": {
+            "title": "Frequently Asked Questions"
+        },
+        "cta": {
+            "title": "Ready to Get Started?",
+            "subtitle": "Contact us today for a free quote"
+        },
+        "stats": {
+            "title": "Our Achievements in Numbers"
+        },
+        "whyChooseUs": {
+            "title": "Why Choose Us",
+            "subtitle": "We provide the best shipping services in the region"
+        },
+        "airFreight": {
+            "overview": [
+                "Air freight is the optimal choice for urgent shipments and high-value goods.",
+                "We provide fast and secure air freight services to all parts of the world."
+            ],
+            "features": {
+                "1": {
+                    "title": "Super Fast",
+                    "desc": "Quick delivery in minimum time"
+                },
+                "2": {
+                    "title": "High Security",
+                    "desc": "Complete protection for your shipments"
+                },
+                "3": {
+                    "title": "Live Tracking",
+                    "desc": "Track your shipment moment by moment"
+                },
+                "4": {
+                    "title": "Global Coverage",
+                    "desc": "We reach all major airports"
+                }
+            },
+            "process": {
+                "1": {
+                    "title": "Booking",
+                    "desc": "Book your shipment online or by phone"
+                },
+                "2": {
+                    "title": "Packing",
+                    "desc": "We pack your goods professionally"
+                },
+                "3": {
+                    "title": "Shipping",
+                    "desc": "We ship your goods via best airlines"
+                },
+                "4": {
+                    "title": "Delivery",
+                    "desc": "We deliver your shipment on time"
+                }
+            },
+            "faq": {
+                "1": {
+                    "question": "How long does air freight take?",
+                    "answer": "Usually 2-5 days depending on destination"
+                },
+                "2": {
+                    "question": "What is the cost of air freight?",
+                    "answer": "Depends on weight and destination, contact us for a quote"
+                },
+                "3": {
+                    "question": "Can I track my shipment?",
+                    "answer": "Yes, we provide live tracking for all shipments"
+                },
+                "4": {
+                    "question": "What is the maximum weight?",
+                    "answer": "We handle shipments up to 10 tons per flight"
+                },
+                "5": {
+                    "question": "Do you provide insurance?",
+                    "answer": "Yes, we provide comprehensive insurance on all air shipments"
+                },
+                "6": {
+                    "question": "What documents are required?",
+                    "answer": "Commercial invoice, packing list, certificate of origin, and customs documents as per country"
+                },
+                "7": {
+                    "question": "Do you ship dangerous goods?",
+                    "answer": "Yes, we have licenses to ship dangerous goods according to IATA standards"
+                },
+                "8": {
+                    "question": "How is volumetric weight calculated?",
+                    "answer": "Length × Width × Height (cm) ÷ 6000 = Volumetric weight (kg)"
+                },
+                "9": {
+                    "question": "Do you provide customs clearance?",
+                    "answer": "Yes, we provide complete customs clearance at all airports"
+                },
+                "10": {
+                    "question": "What are your working hours?",
+                    "answer": "We work 24/7 to receive shipments and inquiries"
+                }
+            },
+            "stats": {
+                "1": {
+                    "number": "10000+",
+                    "label": "Air Shipments Annually"
+                },
+                "2": {
+                    "number": "98%",
+                    "label": "On-Time Delivery Rate"
+                },
+                "3": {
+                    "number": "50+",
+                    "label": "Countries Served"
+                },
+                "4": {
+                    "number": "24/7",
+                    "label": "Customer Support"
+                }
+            },
+            "whyChooseUs": {
+                "1": {
+                    "title": "Extensive Experience",
+                    "desc": "Over 10 years of experience in air freight services"
+                },
+                "2": {
+                    "title": "Global Network",
+                    "desc": "Partnerships with the world's leading airlines"
+                },
+                "3": {
+                    "title": "Competitive Pricing",
+                    "desc": "Best prices with highest quality service"
+                }
+            },
+            "shipmentTypes": {
+                "title": "Air Freight Types",
+                "express": {
+                    "title": "Express Shipping",
+                    "desc": "Delivery in 24-48 hours for urgent shipments",
+                    "icon": "⚡"
+                },
+                "standard": {
+                    "title": "Standard Shipping",
+                    "desc": "Delivery in 3-5 days at economical prices",
+                    "icon": "✈️"
+                },
+                "charter": {
+                    "title": "Charter Flights",
+                    "desc": "Full aircraft for large and special shipments",
+                    "icon": "🛩️"
+                },
+                "dangerous": {
+                    "title": "Dangerous Goods",
+                    "desc": "Specialized shipping for hazardous materials per IATA standards",
+                    "icon": "⚠️"
+                },
+                "perishable": {
+                    "title": "Perishable Goods",
+                    "desc": "Refrigerated shipping for fresh products and pharmaceuticals",
+                    "icon": "❄️"
+                },
+                "valuable": {
+                    "title": "Valuable Goods",
+                    "desc": "Special protection for jewelry and electronics",
+                    "icon": "💎"
+                }
+            }
+        },
+        "roadFreight": {
+            "overview": [
+                "Road freight is the optimal solution for domestic and regional shipments.",
+                "We provide a modern fleet of trucks to ensure safe delivery of your goods."
+            ],
+            "features": {
+                "1": {
+                    "title": "High Flexibility",
+                    "desc": "Flexible schedules to suit your needs"
+                },
+                "2": {
+                    "title": "Low Cost",
+                    "desc": "Competitive prices for road freight"
+                },
+                "3": {
+                    "title": "Wide Coverage",
+                    "desc": "We reach all cities and provinces"
+                },
+                "4": {
+                    "title": "Complete Security",
+                    "desc": "Professional drivers and insured vehicles"
+                }
+            },
+            "process": {
+                "1": {
+                    "title": "Request",
+                    "desc": "Request road freight service"
+                },
+                "2": {
+                    "title": "Pickup",
+                    "desc": "We pick up your goods from your location"
+                },
+                "3": {
+                    "title": "Transport",
+                    "desc": "We transport your goods safely"
+                },
+                "4": {
+                    "title": "Delivery",
+                    "desc": "We deliver on schedule"
+                }
+            },
+            "faq": {
+                "1": {
+                    "question": "What areas do you cover?",
+                    "answer": "We cover all provinces and major cities"
+                },
+                "2": {
+                    "question": "Do you provide insurance?",
+                    "answer": "Yes, all our shipments are fully insured"
+                },
+                "3": {
+                    "question": "How long does delivery take?",
+                    "answer": "1-3 days depending on distance"
+                },
+                "4": {
+                    "question": "What truck sizes are available?",
+                    "answer": "We have trucks from 1 ton to 40 tons"
+                },
+                "5": {
+                    "question": "Do you provide loading and unloading?",
+                    "answer": "Yes, we provide professional loading and unloading team"
+                },
+                "6": {
+                    "question": "Can I track the truck?",
+                    "answer": "Yes, all our trucks are equipped with GPS for live tracking"
+                },
+                "7": {
+                    "question": "What are pickup and delivery times?",
+                    "answer": "We work 24/7 and provide flexible schedules"
+                },
+                "8": {
+                    "question": "Do you ship sensitive goods?",
+                    "answer": "Yes, we have refrigerated trucks for sensitive goods"
+                },
+                "9": {
+                    "question": "What documents are required?",
+                    "answer": "Invoice, packing list, and special documents per cargo type"
+                },
+                "10": {
+                    "question": "Do you provide temporary storage?",
+                    "answer": "Yes, we provide warehouses for temporary storage when needed"
+                }
+            },
+            "stats": {
+                "1": {
+                    "number": "5000+",
+                    "label": "Road Shipments Monthly"
+                },
+                "2": {
+                    "number": "99%",
+                    "label": "Customer Satisfaction"
+                },
+                "3": {
+                    "number": "200+",
+                    "label": "Trucks in Fleet"
+                },
+                "4": {
+                    "number": "100%",
+                    "label": "Insured Shipments"
+                }
+            },
+            "whyChooseUs": {
+                "1": {
+                    "title": "Modern Fleet",
+                    "desc": "Modern trucks equipped with latest technology"
+                },
+                "2": {
+                    "title": "Professional Drivers",
+                    "desc": "Team of experienced and skilled drivers"
+                },
+                "3": {
+                    "title": "Wide Coverage",
+                    "desc": "We reach all cities and provinces"
+                }
+            },
+            "shipmentTypes": {
+                "title": "Road Freight Types",
+                "full-truck": {
+                    "title": "Full Truckload (FTL)",
+                    "desc": "Full truck for your large shipments",
+                    "icon": "🚛"
+                },
+                "partial": {
+                    "title": "Less Than Truckload (LTL)",
+                    "desc": "Share truck with other shipments to save cost",
+                    "icon": "📦"
+                },
+                "refrigerated": {
+                    "title": "Refrigerated Trucks",
+                    "desc": "For fresh and temperature-sensitive products",
+                    "icon": "❄️"
+                },
+                "flatbed": {
+                    "title": "Flatbed Trucks",
+                    "desc": "For large goods and heavy equipment",
+                    "icon": "🏗️"
+                },
+                "express": {
+                    "title": "Express Delivery",
+                    "desc": "Same day or next day delivery",
+                    "icon": "⚡"
+                },
+                "bulk": {
+                    "title": "Bulk Cargo",
+                    "desc": "For bulk materials like grains and sand",
+                    "icon": "🌾"
+                }
+            }
+        },
+        "oceanFreight": {
+            "overview": [
+                "Ocean freight is the optimal choice for large and heavy shipments.",
+                "We provide cost-effective and secure sea freight solutions."
+            ],
+            "features": {
+                "1": {
+                    "title": "Low Cost",
+                    "desc": "Best prices for large shipments"
+                },
+                "2": {
+                    "title": "Large Capacity",
+                    "desc": "We handle shipments of all sizes"
+                },
+                "3": {
+                    "title": "Complete Security",
+                    "desc": "Full protection during transport"
+                },
+                "4": {
+                    "title": "Global Ports",
+                    "desc": "We reach all major ports"
+                }
+            },
+            "process": {
+                "1": {
+                    "title": "Booking",
+                    "desc": "Book your space in the container"
+                },
+                "2": {
+                    "title": "Loading",
+                    "desc": "We load your goods professionally"
+                },
+                "3": {
+                    "title": "Shipping",
+                    "desc": "We ship via best shipping lines"
+                },
+                "4": {
+                    "title": "Delivery",
+                    "desc": "We deliver to the destination port"
+                }
+            },
+            "faq": {
+                "1": {
+                    "question": "How long does ocean freight take?",
+                    "answer": "15-45 days depending on destination"
+                },
+                "2": {
+                    "question": "What container types are available?",
+                    "answer": "We provide 20 and 40 ft containers, standard and refrigerated"
+                },
+                "3": {
+                    "question": "Do you provide customs clearance?",
+                    "answer": "Yes, we provide complete customs clearance services"
+                },
+                "4": {
+                    "question": "What is the container cost?",
+                    "answer": "Depends on destination and container type, contact us for a quote"
+                },
+                "5": {
+                    "question": "Can I share a container?",
+                    "answer": "Yes, we provide LCL service to share containers and save cost"
+                },
+                "6": {
+                    "question": "What documents are required?",
+                    "answer": "Bill of lading, commercial invoice, packing list, certificate of origin"
+                },
+                "7": {
+                    "question": "Do you provide marine insurance?",
+                    "answer": "Yes, we provide comprehensive insurance on all ocean shipments"
+                },
+                "8": {
+                    "question": "What ports do you serve?",
+                    "answer": "We serve all major ports in Egypt and worldwide"
+                },
+                "9": {
+                    "question": "Do you ship dangerous goods?",
+                    "answer": "Yes, we have licenses to ship dangerous goods per IMO standards"
+                },
+                "10": {
+                    "question": "How is the cost calculated?",
+                    "answer": "Based on container size, weight, destination, and cargo type"
+                }
+            },
+            "stats": {
+                "1": {
+                    "number": "2000+",
+                    "label": "Containers Annually"
+                },
+                "2": {
+                    "number": "95%",
+                    "label": "Safe Delivery Rate"
+                },
+                "3": {
+                    "number": "30+",
+                    "label": "Major Ports"
+                },
+                "4": {
+                    "number": "15+",
+                    "label": "Years Experience"
+                }
+            },
+            "whyChooseUs": {
+                "1": {
+                    "title": "Cost Effective",
+                    "desc": "Best prices for large and heavy shipments"
+                },
+                "2": {
+                    "title": "High Reliability",
+                    "desc": "Partnerships with world's leading shipping lines"
+                },
+                "3": {
+                    "title": "Complete Services",
+                    "desc": "From loading to delivery with customs clearance"
+                }
+            },
+            "shipmentTypes": {
+                "title": "Ocean Freight Types",
+                "fcl": {
+                    "title": "Full Container Load (FCL)",
+                    "desc": "Full container for your large shipments 20 or 40 ft",
+                    "icon": "📦"
+                },
+                "lcl": {
+                    "title": "Less than Container Load (LCL)",
+                    "desc": "Share container with other shipments",
+                    "icon": "📦"
+                },
+                "reefer": {
+                    "title": "Refrigerated Containers",
+                    "desc": "For fresh and temperature-sensitive products",
+                    "icon": "❄️"
+                },
+                "bulk": {
+                    "title": "Bulk Cargo",
+                    "desc": "For grains and bulk materials",
+                    "icon": "🌾"
+                },
+                "roro": {
+                    "title": "Roll-on/Roll-off (RoRo)",
+                    "desc": "For vehicles and mobile equipment",
+                    "icon": "🚗"
+                },
+                "breakbulk": {
+                    "title": "Break Bulk",
+                    "desc": "For heavy equipment and non-standard cargo",
+                    "icon": "🏗️"
+                }
+            }
+        },
+        "export": {
+            "overview": [
+                "We provide comprehensive export services for all types of products.",
+                "Our team helps you reach global markets easily."
+            ],
+            "features": {
+                "1": {
+                    "title": "Global Markets",
+                    "desc": "We export to over 50 countries"
+                },
+                "2": {
+                    "title": "Documentation",
+                    "desc": "We help you with all documents"
+                },
+                "3": {
+                    "title": "Shipping",
+                    "desc": "We ship your products safely"
+                },
+                "4": {
+                    "title": "Follow-up",
+                    "desc": "We track your shipment until arrival"
+                }
+            },
+            "process": {
+                "1": {
+                    "title": "Consultation",
+                    "desc": "We discuss your needs and requirements"
+                },
+                "2": {
+                    "title": "Preparation",
+                    "desc": "We prepare all necessary documents"
+                },
+                "3": {
+                    "title": "Shipping",
+                    "desc": "We ship your products"
+                },
+                "4": {
+                    "title": "Follow-up",
+                    "desc": "We track until delivery"
+                }
+            },
+            "faq": {
+                "1": {
+                    "question": "What products can be exported?",
+                    "answer": "We export all types of agricultural and industrial products"
+                },
+                "2": {
+                    "question": "Do you help with documentation?",
+                    "answer": "Yes, we help with all procedures and documents"
+                },
+                "3": {
+                    "question": "What markets do you export to?",
+                    "answer": "We export to over 50 countries worldwide"
+                },
+                "4": {
+                    "question": "What documents are required for export?",
+                    "answer": "Commercial invoice, certificate of origin, packing list, health certificates per product"
+                },
+                "5": {
+                    "question": "How long does the export process take?",
+                    "answer": "7-30 days depending on destination and shipping type"
+                },
+                "6": {
+                    "question": "Do you provide quality certificates?",
+                    "answer": "Yes, we help obtain all required certificates"
+                },
+                "7": {
+                    "question": "What is the export cost?",
+                    "answer": "Depends on product type, quantity, and destination - contact us for a quote"
+                },
+                "8": {
+                    "question": "Do you provide export consultation?",
+                    "answer": "Yes, we provide comprehensive consultation for entering new markets"
+                },
+                "9": {
+                    "question": "Do you provide packing services?",
+                    "answer": "Yes, we provide packing services per international standards"
+                },
+                "10": {
+                    "question": "How is payment handled?",
+                    "answer": "We accept all international payment methods and letters of credit"
+                }
+            },
+            "stats": {
+                "1": {
+                    "number": "50+",
+                    "label": "Countries We Export To"
+                },
+                "2": {
+                    "number": "1000+",
+                    "label": "Products Exported"
+                },
+                "3": {
+                    "number": "100%",
+                    "label": "International Standards Compliance"
+                },
+                "4": {
+                    "number": "20+",
+                    "label": "Trade Partners"
+                }
+            },
+            "whyChooseUs": {
+                "1": {
+                    "title": "Export Expertise",
+                    "desc": "Specialized team in export procedures and documentation"
+                },
+                "2": {
+                    "title": "Wide Network",
+                    "desc": "Strong relationships with importers worldwide"
+                },
+                "3": {
+                    "title": "Complete Support",
+                    "desc": "Full assistance from start to product arrival"
+                }
+            },
+            "shipmentTypes": {
+                "title": "Export Types",
+                "agricultural": {
+                    "title": "Agricultural Products",
+                    "desc": "Fruits, vegetables, fresh and frozen crops",
+                    "icon": "🌾"
+                },
+                "food": {
+                    "title": "Food Products",
+                    "desc": "Packaged and processed food products",
+                    "icon": "🍽️"
+                },
+                "industrial": {
+                    "title": "Industrial Products",
+                    "desc": "Equipment, machinery, and industrial products",
+                    "icon": "🏭"
+                },
+                "textiles": {
+                    "title": "Textiles & Garments",
+                    "desc": "Ready-made garments and textiles",
+                    "icon": "👔"
+                },
+                "furniture": {
+                    "title": "Furniture",
+                    "desc": "Home and office furniture for export",
+                    "icon": "🪑"
+                },
+                "handicrafts": {
+                    "title": "Handicrafts",
+                    "desc": "Handmade crafts and products",
+                    "icon": "🎨"
+                }
+            }
+        },
+        "customsClearance": {
+            "overview": [
+                "We provide fast and efficient customs clearance services.",
+                "Our specialized team ensures smooth passage of your shipments."
+            ],
+            "features": {
+                "1": {
+                    "title": "Fast Service",
+                    "desc": "Quick clearance in record time"
+                },
+                "2": {
+                    "title": "Experience",
+                    "desc": "Specialized team with extensive experience"
+                },
+                "3": {
+                    "title": "Transparency",
+                    "desc": "Clear explanation of all fees"
+                },
+                "4": {
+                    "title": "Follow-up",
+                    "desc": "Continuous follow-up until release"
+                }
+            },
+            "process": {
+                "1": {
+                    "title": "Inspection",
+                    "desc": "We inspect documents and papers"
+                },
+                "2": {
+                    "title": "Submission",
+                    "desc": "We submit papers to customs"
+                },
+                "3": {
+                    "title": "Examination",
+                    "desc": "We accompany customs examination"
+                },
+                "4": {
+                    "title": "Release",
+                    "desc": "We receive goods after release"
+                }
+            },
+            "faq": {
+                "1": {
+                    "question": "How long does customs clearance take?",
+                    "answer": "Usually 1-3 working days"
+                },
+                "2": {
+                    "question": "What documents are required?",
+                    "answer": "Invoice, bill of lading, certificate of origin"
+                },
+                "3": {
+                    "question": "Do you cover customs duties?",
+                    "answer": "We clarify all fees in advance"
+                },
+                "4": {
+                    "question": "Do you work at all ports?",
+                    "answer": "Yes, we work at all Egyptian ports and airports"
+                },
+                "5": {
+                    "question": "What are the customs duties?",
+                    "answer": "Varies by cargo type and value - we provide advance estimate"
+                },
+                "6": {
+                    "question": "Do you provide temporary storage?",
+                    "answer": "Yes, we provide customs warehouses for temporary storage"
+                },
+                "7": {
+                    "question": "How are fees calculated?",
+                    "answer": "According to customs tariff, cargo type and value"
+                },
+                "8": {
+                    "question": "Do you help with customs exemptions?",
+                    "answer": "Yes, we help obtain available exemptions"
+                },
+                "9": {
+                    "question": "What are your working hours?",
+                    "answer": "We work 24/7 to serve our clients"
+                },
+                "10": {
+                    "question": "Do you provide detailed reports?",
+                    "answer": "Yes, we provide complete reports on all procedures and fees"
+                }
+            },
+            "stats": {
+                "1": {
+                    "number": "3000+",
+                    "label": "Shipments Cleared Annually"
+                },
+                "2": {
+                    "number": "24",
+                    "label": "Average Clearance Hours"
+                },
+                "3": {
+                    "number": "100%",
+                    "label": "Legal Compliance"
+                },
+                "4": {
+                    "number": "15+",
+                    "label": "Customs Experts"
+                }
+            },
+            "whyChooseUs": {
+                "1": {
+                    "title": "Specialized Experts",
+                    "desc": "Team of experts in customs procedures"
+                },
+                "2": {
+                    "title": "Fast Processing",
+                    "desc": "Quick and efficient clearance for all shipment types"
+                },
+                "3": {
+                    "title": "Full Transparency",
+                    "desc": "Clear explanation of all fees and procedures upfront"
+                }
+            },
+            "shipmentTypes": {
+                "title": "Customs Services Types",
+                "import": {
+                    "title": "Import Clearance",
+                    "desc": "Complete customs clearance for imported goods",
+                    "icon": "📥"
+                },
+                "export": {
+                    "title": "Export Clearance",
+                    "desc": "Export procedures and customs clearance",
+                    "icon": "📤"
+                },
+                "transit": {
+                    "title": "Transit Goods",
+                    "desc": "Clearance for transit and transshipment goods",
+                    "icon": "🔄"
+                },
+                "temporary": {
+                    "title": "Temporary Import",
+                    "desc": "Clearance for temporary goods and exhibitions",
+                    "icon": "⏱️"
+                },
+                "personal": {
+                    "title": "Personal Effects",
+                    "desc": "Clearance for luggage and personal belongings",
+                    "icon": "🧳"
+                },
+                "vehicles": {
+                    "title": "Vehicle Clearance",
+                    "desc": "Customs clearance for cars and vehicles",
+                    "icon": "🚗"
+                }
+            }
+        },
+        "domesticTransport": {
+            "overview": [
+                "We provide reliable domestic transport services.",
+                "Fast and secure delivery to all cities and provinces."
+            ],
+            "features": {
+                "1": {
+                    "title": "Wide Coverage",
+                    "desc": "We reach all provinces"
+                },
+                "2": {
+                    "title": "Fast Delivery",
+                    "desc": "Quick delivery in record time"
+                },
+                "3": {
+                    "title": "Competitive Prices",
+                    "desc": "Best prices in the market"
+                },
+                "4": {
+                    "title": "Complete Security",
+                    "desc": "All shipments are fully insured"
+                }
+            },
+            "process": {
+                "1": {
+                    "title": "Request",
+                    "desc": "Request transport service"
+                },
+                "2": {
+                    "title": "Pickup",
+                    "desc": "We pick up from your location"
+                },
+                "3": {
+                    "title": "Transport",
+                    "desc": "We transport safely"
+                },
+                "4": {
+                    "title": "Delivery",
+                    "desc": "We deliver on time"
+                }
+            },
+            "faq": {
+                "1": {
+                    "question": "What areas do you cover?",
+                    "answer": "We cover all provinces"
+                },
+                "2": {
+                    "question": "Do you provide home delivery?",
+                    "answer": "Yes, we provide delivery to homes and businesses"
+                },
+                "3": {
+                    "question": "What are your working hours?",
+                    "answer": "We work 24/7 to serve you"
+                },
+                "4": {
+                    "question": "How long does delivery take?",
+                    "answer": "From a few hours to 3 days depending on distance"
+                },
+                "5": {
+                    "question": "Do you provide express delivery?",
+                    "answer": "Yes, we provide same-day delivery for major cities"
+                },
+                "6": {
+                    "question": "What shipment sizes are available?",
+                    "answer": "From small parcels to large shipments by truck"
+                },
+                "7": {
+                    "question": "Can I track my shipment?",
+                    "answer": "Yes, all our shipments are trackable in real-time"
+                },
+                "8": {
+                    "question": "Do you provide insurance?",
+                    "answer": "Yes, all shipments are fully insured"
+                },
+                "9": {
+                    "question": "How is the cost calculated?",
+                    "answer": "Based on weight, size, and distance - contact us for a quote"
+                },
+                "10": {
+                    "question": "Do you provide home pickup?",
+                    "answer": "Yes, we provide pickup from anywhere"
+                }
+            },
+            "stats": {
+                "1": {
+                    "number": "8000+",
+                    "label": "Domestic Shipments Monthly"
+                },
+                "2": {
+                    "number": "99%",
+                    "label": "On-Time Delivery Rate"
+                },
+                "3": {
+                    "number": "27",
+                    "label": "Provinces Covered"
+                },
+                "4": {
+                    "number": "24/7",
+                    "label": "Continuous Service"
+                }
+            },
+            "whyChooseUs": {
+                "1": {
+                    "title": "Fast Delivery",
+                    "desc": "Same-day delivery service for major cities"
+                },
+                "2": {
+                    "title": "Live Tracking",
+                    "desc": "Track your shipment in real-time via GPS"
+                },
+                "3": {
+                    "title": "High Flexibility",
+                    "desc": "Flexible schedules to suit your specific needs"
+                }
+            },
+            "shipmentTypes": {
+                "title": "Domestic Transport Types",
+                "express": {
+                    "title": "Express Delivery",
+                    "desc": "Same day or next day delivery",
+                    "icon": "⚡"
+                },
+                "standard": {
+                    "title": "Standard Delivery",
+                    "desc": "Delivery in 2-3 days at economical prices",
+                    "icon": "📦"
+                },
+                "bulk": {
+                    "title": "Large Shipments",
+                    "desc": "Transport of large and heavy shipments",
+                    "icon": "🚛"
+                },
+                "furniture": {
+                    "title": "Furniture Moving",
+                    "desc": "Specialized service for moving furniture",
+                    "icon": "🪑"
+                },
+                "cold": {
+                    "title": "Refrigerated Transport",
+                    "desc": "For fresh and sensitive products",
+                    "icon": "❄️"
+                },
+                "documents": {
+                    "title": "Document Delivery",
+                    "desc": "Fast and secure delivery of important documents",
+                    "icon": "📄"
+                }
+            }
+        }
+    },
+    "productDetail": {
+        "subtitle": "Our Premium Products",
+        "specifications": "Specifications",
+        "benefits": {
+            "title": "Benefits"
+        },
+        "exportInfo": {
+            "title": "Export Information"
+        },
+        "requestQuote": "Request Quote",
+        "backToProducts": "Back to Products",
+        "cta": {
+            "title": "Interested in this Product?",
+            "subtitle": "Contact us for more information"
+        }
+    },
+    "admin": {
+        "signin": {
+            "title": "Admin Sign In",
+            "subtitle": "Enter your credentials to access the dashboard",
+            "email": "Email",
+            "password": "Password",
+            "signIn": "Sign In",
+            "signingIn": "Signing in...",
+            "backToHome": "Back to Home"
+        },
+        "dashboard": {
+            "welcome": "Welcome to Dashboard",
+            "adminPanel": "Admin Panel",
+            "stats": {
+                "products": "Products",
+                "services": "Services",
+                "inquiries": "Inquiries",
+                "visitors": "Visitors"
+            },
+            "recentInquiries": "Recent Inquiries",
+            "quickActions": "Quick Actions",
+            "addProduct": "Add Product",
+            "addCategory": "Add Category",
+            "viewMessages": "View Messages",
+            "settings": "Settings"
+        },
+        "menu": {
+            "dashboard": "Dashboard",
+            "products": "Products",
+            "services": "Services",
+            "messages": "Messages",
+            "settings": "Settings"
+        },
+        "logout": "Logout",
+        "viewSite": "View Site"
+    },
+    "featuresPage": {
+        "solutions": {
+            "title": "Specialized Solutions",
+            "subtitle": "Customized Logistics Solutions",
+            "description": "We provide specialized shipping solutions for different industries",
+            "intro": {
+                "title": "Solutions Designed Specifically for Your Industry",
+                "content": "We understand that every industry has unique requirements. That's why we offer customized logistics solutions that meet your specific needs, whether you're in manufacturing, agriculture, pharmaceuticals, or any other sector."
+            },
+            "industrial": {
+                "title": "Manufacturing & Industry",
+                "desc": "Specialized shipping solutions for industrial equipment and heavy machinery with safety and security guarantees"
+            },
+            "agricultural": {
+                "title": "Agriculture & Fresh Products",
+                "desc": "Safe and fast transport for agricultural and fresh products while maintaining quality"
+            },
+            "pharmaceutical": {
+                "title": "Pharmaceuticals & Healthcare",
+                "desc": "Specialized shipping for medicines and medical supplies with temperature control"
+            },
+            "retail": {
+                "title": "Retail & E-commerce",
+                "desc": "Fast and reliable delivery solutions for retailers and online stores"
+            },
+            "electronics": {
+                "title": "Electronics & Technology",
+                "desc": "Safe transport for sensitive electronic devices and technical equipment"
+            },
+            "food": {
+                "title": "Food & Beverages",
+                "desc": "Specialized shipping for food products while maintaining food safety standards"
+            },
+            "process": {
+                "title": "How We Design Solutions",
+                "step1": {
+                    "title": "Analysis",
+                    "desc": "We analyze your needs and industry requirements"
+                },
+                "step2": {
+                    "title": "Design",
+                    "desc": "We design a customized logistics solution for you"
+                },
+                "step3": {
+                    "title": "Implementation",
+                    "desc": "We implement the solution efficiently and professionally"
+                },
+                "step4": {
+                    "title": "Optimization",
+                    "desc": "We continuously improve the service"
+                }
+            },
+            "cta": {
+                "title": "Ready for a Customized Solution?",
+                "subtitle": "Contact us today to design the perfect solution for your industry"
+            }
+        },
+        "network": {
+            "title": "Local Distribution Network",
+            "subtitle": "We Cover All Areas of the Republic",
+            "description": "Our large fleet ensures your shipments reach all governorates",
+            "intro": {
+                "title": "Harby Eagle - Comprehensive Coverage of All Republic Areas",
+                "content": "Harby Eagle is one of the leading companies in the field of export and shipping (sea, air and land). In addition to customs clearance for all incoming and outgoing shipments. The company is also distinguished by having a large fleet of vehicles covering all areas of the republic."
+            },
+            "stats": {
+                "countries": "24/7 Support Available",
+                "countriesLabel": "Customer Service",
+                "airports": "100% Customer Satisfaction",
+                "airportsLabel": "Service Quality",
+                "ports": "27",
+                "portsLabel": "Governorates Covered",
+                "partners": "200+",
+                "partnersLabel": "Vehicles in Fleet"
+            },
+            "regionsTitle": "Coverage Areas in the Republic",
+            "regions": {
+                "middleEast": {
+                    "title": "Greater Cairo",
+                    "desc": "Comprehensive coverage for Cairo, Giza and Qalyubia"
+                },
+                "asia": {
+                    "title": "Alexandria & North Coast",
+                    "desc": "Fast shipping services to North Coast governorates"
+                },
+                "europe": {
+                    "title": "Delta Region",
+                    "desc": "Complete coverage of Delta governorates"
+                },
+                "africa": {
+                    "title": "Upper Egypt",
+                    "desc": "Reliable services to all Upper Egypt governorates"
+                },
+                "americas": {
+                    "title": "Canal & Red Sea",
+                    "desc": "Comprehensive coverage of Canal and Red Sea area"
+                },
+                "oceania": {
+                    "title": "New Valley & Oases",
+                    "desc": "Shipping services to all New Valley areas"
+                }
+            },
+            "cta": {
+                "title": "Where Do You Want to Ship?",
+                "subtitle": "We reach anywhere in the republic"
+            }
+        },
+        "support": {
+            "title": "Customer Support",
+            "subtitle": "We Are Here to Help You",
+            "description": "Support team available around the clock to serve you",
+            "intro": {
+                "title": "Exceptional 24/7 Support",
+                "content": "We believe that excellent customer service is the foundation of our success. Our specialized team is available 24/7 to help you with any inquiry or issue."
+            },
+            "channelsTitle": "Contact Channels",
+            "channels": {
+                "phone": {
+                    "title": "Phone Support",
+                    "desc": "Talk to our experts directly via phone"
+                },
+                "email": {
+                    "title": "Email",
+                    "desc": "Email us and we'll respond as soon as possible"
+                },
+                "chat": {
+                    "title": "Live Chat",
+                    "desc": "Instant chat with support team"
+                },
+                "whatsapp": {
+                    "title": "WhatsApp",
+                    "desc": "Contact us via WhatsApp for quick response"
+                }
+            },
+            "featuresTitle": "Support Features",
+            "features": {
+                "available": {
+                    "title": "Available 24/7",
+                    "desc": "Our team is ready to serve you anytime"
+                },
+                "multilingual": {
+                    "title": "Multilingual Support",
+                    "desc": "We speak your language - support in over 10 languages"
+                },
+                "expert": {
+                    "title": "Expert Team",
+                    "desc": "Specialists with extensive experience in logistics"
+                },
+                "fast": {
+                    "title": "Quick Response",
+                    "desc": "We respond to your inquiries within minutes"
+                },
+                "tracking": {
+                    "title": "Shipment Tracking",
+                    "desc": "Instant help with tracking your shipments"
+                },
+                "dedicated": {
+                    "title": "Dedicated Account Manager",
+                    "desc": "For large clients - personal account manager"
+                }
+            },
+            "cta": {
+                "title": "Need Help?",
+                "subtitle": "Our team is ready to answer all your inquiries"
+            }
+        }
+    }
+}

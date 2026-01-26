@@ -1,0 +1,264 @@
+{
+  "ar": {
+    "header": {
+      "logo": "هاربي إيجل",
+      "nav": {
+        "home": "الرئيسية",
+        "about": "من نحن",
+        "services": "خدماتنا",
+        "products": "منتجاتنا",
+        "blog": "المدونة",
+        "contact": "اتصل بنا"
+      },
+      "contact": {
+        "label": "اتصل بنا مجاناً",
+        "number": "+20 123 456 7890"
+      }
+    },
+    "hero": {
+      "title": "نحو كل",
+      "titleHighlight": "وجهة",
+      "subtitle": "شريكك الموثوق في الشحن والتصدير عبر البحر والجو والبر",
+      "cta": "اكتشف خدماتنا"
+    },
+    "about": {
+      "subtitle": "لماذا تختارنا",
+      "title": "نحن وكالة محترفة للشحن والخدمات اللوجستية",
+      "description": "شركة هاربي إيجل هي شركة رائدة في مجال الشحن والتصدير، نقدم حلولاً متكاملة للشحن البحري والجوي والبري، بالإضافة إلى خدمات التخليص الجمركي والنقل الداخلي.",
+      "features": [
+        "حلول لوجستية متكاملة تتجاوز مجرد الشحن لتحدث ثورة في عملك",
+        "خدمات شحن مبتكرة من خلال التفاني والتكنولوجيا الحديثة",
+        "نفخر بخدمة عملائنا بأمان واحترافية عالية",
+        "جودة لا تتأثر بمرور الزمن - السلامة والجودة والاحترافية",
+        "الجودة تظهر في كل خطوة نقوم بها في عالم الأعمال",
+        "فريق متخصص ذو خبرة واسعة في مجال الشحن الدولي"
+      ],
+      "cta": "اعرف المزيد"
+    },
+    "services": {
+      "subtitle": "جميع الخدمات",
+      "title": "موثوقون في خدماتنا",
+      "description": "نقدم مجموعة شاملة من خدمات الشحن والتصدير التي تلبي جميع احتياجاتك اللوجستية",
+      "list": [
+        {
+          "number": "01",
+          "title": "الشحن الجوي",
+          "description": "خدمات شحن جوي سريعة وآمنة لجميع أنواع البضائع مع تتبع لحظي للشحنات"
+        },
+        {
+          "number": "02",
+          "title": "الشحن البري",
+          "description": "نقل بري موثوق عبر الطرق البرية مع أسطول حديث من الشاحنات"
+        },
+        {
+          "number": "03",
+          "title": "الشحن البحري",
+          "description": "حلول شحن بحري اقتصادية للبضائع الكبيرة والحاويات الكاملة"
+        },
+        {
+          "number": "04",
+          "title": "التخليص الجمركي",
+          "description": "خدمات تخليص جمركي احترافية لتسهيل إجراءات الاستيراد والتصدير"
+        },
+        {
+          "number": "05",
+          "title": "النقل الداخلي",
+          "description": "خدمات نقل داخلي شاملة من وإلى الموانئ والمطارات"
+        }
+      ],
+      "viewDetail": "عرض التفاصيل"
+    },
+    "products": {
+      "subtitle": "منتجاتنا المصدرة",
+      "title": "نصدر أجود المنتجات المصرية",
+      "description": "نفخر بتصدير مجموعة متنوعة من المنتجات المصرية عالية الجودة إلى جميع أنحاء العالم",
+      "categories": {
+        "all": "الكل",
+        "vegetables": "خضروات",
+        "fruits": "فواكه",
+        "charcoal": "فحم",
+        "furniture": "موبيليا",
+        "alfalfa": "برسيم حجازي",
+        "legumes": "بقوليات",
+        "food": "منتجات غذائية"
+      },
+      "viewGallery": "عرض المعرض"
+    },
+    "features": {
+      "subtitle": "مميزاتنا",
+      "title": "لدينا مجموعة واسعة من الحلول",
+      "description": "نقدم حلولاً مبتكرة ومتخصصة تلبي جميع احتياجاتك في مجال الشحن والتصدير",
+      "list": [
+        {
+          "title": "حلول متخصصة ومبتكرة",
+          "description": "هدفنا هو تحسين سلسلة التوريد الخاصة بك لنقدم لك أفضل خدمة ممكنة"
+        },
+        {
+          "title": "مستودعات متعددة",
+          "description": "نوفر مواقع متعددة للتسليم والاستلام حتى لا تقلق بشأن أي شيء"
+        },
+        {
+          "title": "تتبع سهل ومريح",
+          "description": "رقم تتبع لكامل العملية حتى تتمكن من معرفة الموقع الدقيق لشحنتك"
+        }
+      ],
+      "cta": "اقرأ المزيد"
+    },
+    "blog": {
+      "subtitle": "مدونتنا",
+      "title": "آخر الأخبار والفعاليات",
+      "description": "تابع آخر الأخبار والتحديثات في عالم الشحن والتصدير",
+      "readMore": "اقرأ المزيد"
+    },
+    "contact": {
+      "title": "تواصل معنا",
+      "description": "نحن هنا للإجابة على جميع استفساراتك",
+      "form": {
+        "name": "الاسم",
+        "email": "البريد الإلكتروني",
+        "phone": "رقم الهاتف",
+        "message": "الرسالة",
+        "submit": "إرسال"
+      }
+    },
+    "footer": {
+      "about": "عن الشركة",
+      "aboutText": "هاربي إيجل - شريكك الموثوق في الشحن والتصدير",
+      "quickLinks": "روابط سريعة",
+      "services": "خدماتنا",
+      "contact": "معلومات الاتصال",
+      "rights": "جميع الحقوق محفوظة"
+    }
+  },
+  "en": {
+    "header": {
+      "logo": "Harpy Eagle",
+      "nav": {
+        "home": "Home",
+        "about": "About",
+        "services": "Services",
+        "products": "Products",
+        "blog": "Blog",
+        "contact": "Contact"
+      },
+      "contact": {
+        "label": "Free Call",
+        "number": "+20 123 456 7890"
+      }
+    },
+    "hero": {
+      "title": "To Every",
+      "titleHighlight": "Direction",
+      "subtitle": "Your trusted partner in shipping and export via sea, air, and land",
+      "cta": "View Services"
+    },
+    "about": {
+      "subtitle": "Why Choose Us",
+      "title": "We Are Professional Logistics & Shipping Agency",
+      "description": "Harpy Eagle is a leading company in shipping and export, offering comprehensive solutions for sea, air, and land freight, as well as customs clearance and internal transportation services.",
+      "features": [
+        "Comprehensive logistics solutions that go beyond shipping to revolutionize your business",
+        "Innovative shipping services through dedication and modern technology",
+        "We pride ourselves on serving our customers safely and professionally",
+        "Quality that stands the test of time - safety, quality, and professionalism",
+        "Quality shows in every move we make in the business world",
+        "Specialized team with extensive experience in international shipping"
+      ],
+      "cta": "Learn More"
+    },
+    "services": {
+      "subtitle": "All Services",
+      "title": "Trusted For Our Services",
+      "description": "We offer a comprehensive range of shipping and export services that meet all your logistics needs",
+      "list": [
+        {
+          "number": "01",
+          "title": "Air Freight",
+          "description": "Fast and secure air freight services for all types of cargo with real-time tracking"
+        },
+        {
+          "number": "02",
+          "title": "Road Freight",
+          "description": "Reliable road transportation with a modern fleet of trucks"
+        },
+        {
+          "number": "03",
+          "title": "Ocean Freight",
+          "description": "Cost-effective ocean freight solutions for large cargo and full containers"
+        },
+        {
+          "number": "04",
+          "title": "Customs Clearance",
+          "description": "Professional customs clearance services to facilitate import and export procedures"
+        },
+        {
+          "number": "05",
+          "title": "Internal Transport",
+          "description": "Comprehensive internal transportation services to and from ports and airports"
+        }
+      ],
+      "viewDetail": "View Detail"
+    },
+    "products": {
+      "subtitle": "Our Export Products",
+      "title": "We Export The Finest Egyptian Products",
+      "description": "We pride ourselves on exporting a diverse range of high-quality Egyptian products worldwide",
+      "categories": {
+        "all": "All",
+        "vegetables": "Vegetables",
+        "fruits": "Fruits",
+        "charcoal": "Charcoal",
+        "furniture": "Furniture",
+        "alfalfa": "Alfalfa Hay",
+        "legumes": "Legumes",
+        "food": "Food Products"
+      },
+      "viewGallery": "View Gallery"
+    },
+    "features": {
+      "subtitle": "Our Features",
+      "title": "Has a wide range of solutions",
+      "description": "We provide innovative and specialized solutions that meet all your shipping and export needs",
+      "list": [
+        {
+          "title": "Specialized and innovative solutions",
+          "description": "Our aim is to optimize your supply chain so we can give you the best possible service"
+        },
+        {
+          "title": "Multiple warehouses",
+          "description": "We provide multiple drop-off and pickup locations so you don't have to worry about anything"
+        },
+        {
+          "title": "Easy and convenient tracking",
+          "description": "A tracking number for the entire process so you can find the exact location of your shipment"
+        }
+      ],
+      "cta": "Read More"
+    },
+    "blog": {
+      "subtitle": "Our Blog",
+      "title": "Recent news & events",
+      "description": "Follow the latest news and updates in the world of shipping and export",
+      "readMore": "Read More"
+    },
+    "contact": {
+      "title": "Contact Us",
+      "description": "We are here to answer all your inquiries",
+      "form": {
+        "name": "Name",
+        "email": "Email",
+        "phone": "Phone Number",
+        "message": "Message",
+        "submit": "Submit"
+      }
+    },
+    "footer": {
+      "about": "About Company",
+      "aboutText": "Harpy Eagle - Your trusted partner in shipping and export",
+      "quickLinks": "Quick Links",
+      "services": "Our Services",
+      "contact": "Contact Information",
+      "rights": "All Rights Reserved"
+    }
+  }
+}

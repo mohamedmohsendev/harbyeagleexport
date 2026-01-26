@@ -1,0 +1,68 @@
+{
+    "version": 2,
+    "buildCommand": "npm run build",
+    "outputDirectory": "dist",
+    "installCommand": "npm install",
+    "framework": "vite",
+    "rewrites": [
+        {
+            "source": "/api/categories/:id",
+            "destination": "/api/categories"
+        },
+        {
+            "source": "/api/products/:id",
+            "destination": "/api/products"
+        },
+        {
+            "source": "/api/messages/unread/count",
+            "destination": "/api/messages?action=unread-count"
+        },
+        {
+            "source": "/api/messages/:id/read",
+            "destination": "/api/messages?action=read"
+        },
+        {
+            "source": "/api/messages/:id",
+            "destination": "/api/messages"
+        },
+        {
+            "source": "/api/auth/login",
+            "destination": "/api/auth"
+        },
+        {
+            "source": "/api/visits/track",
+            "destination": "/api/visits?action=track"
+        },
+        {
+            "source": "/api/visits/stats",
+            "destination": "/api/visits?action=stats"
+        },
+        {
+            "source": "/(.*)",
+            "destination": "/index.html"
+        }
+    ],
+    "headers": [
+        {
+            "source": "/api/(.*)",
+            "headers": [
+                {
+                    "key": "Access-Control-Allow-Credentials",
+                    "value": "true"
+                },
+                {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                },
+                {
+                    "key": "Access-Control-Allow-Methods",
+                    "value": "GET,POST,PUT,DELETE,OPTIONS"
+                },
+                {
+                    "key": "Access-Control-Allow-Headers",
+                    "value": "X-Requested-With, Content-Type, Authorization"
+                }
+            ]
+        }
+    ]
+}
