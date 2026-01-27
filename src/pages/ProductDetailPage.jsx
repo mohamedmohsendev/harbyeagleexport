@@ -1,13 +1,38 @@
 import { useParams, Link, useNavigate } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
+import { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import PageHeader from '../components/shared/PageHeader';
 import MediaSlider from '../components/shared/MediaSlider';
+import { getProductById } from '../api/products';
 
 const ProductDetailPage = () => {
     const { productId } = useParams();
     const { t, i18n } = useTranslation();
     const navigate = useNavigate();
+    const [product, setProduct] = useState(null);
+    const [loading, setLoading] = useState(true);
+    const [error, setError] = useState(null);
+
+    useEffect(() => {
+        loadProduct();
+    }, [productId]);
+
+    const loadProduct = async () => {
+        try {
+            setLoading(true);
+            const result = await getProductById(productId);
+            if (result.success) {
+                setProduct(result.data);
+            } else {
+                setError(result.error);
+            }
+        } catch (err) {
+            setError('حدث خطأ في تحميل المنتج');
+        } finally {
+            setLoading(false);
+        }
+    };
 
     const handleRequestQuote = () => {
         navigate('/');
@@ -19,111 +44,54 @@ const ProductDetailPage = () => {
         }, 100);
     };
 
-    const productsData = {
-        'fresh-crops': {
-            name: 'Fresh Crops',
-            nameAr: 'محاصيل طازجة',
-            category: 'freshCrops',
-            image: '/images/fresh_vegetables_export_1769140182299.png',
-            gallery_images: [
-                '/images/fresh_vegetables_export_1769140182299.png',
-                '/images/food_products_export_1769140230147.png'
-            ],
-            gallery_videos: [],
-            emoji: '🌾'
-        },
-        'fresh-vegetables': {
-            name: 'Fresh Vegetables',
-            nameAr: 'خضروات طازجة',
-            category: 'vegetables',
-            image: '/images/fresh_vegetables_export_1769140182299.png',
-            gallery_images: [
-                '/images/fresh_vegetables_export_1769140182299.png'
-            ],
-            gallery_videos: [],
-            emoji: '🥬'
-        },
-        'fresh-fruits': {
-            name: 'Fresh Fruits',
-            nameAr: 'فواكه طازجة',
-            category: 'vegetables',
-            image: '/images/fresh_vegetables_export_1769140182299.png',
-            gallery_images: [
-                '/images/fresh_vegetables_export_1769140182299.png'
-            ],
-            gallery_videos: [],
-            emoji: '🍎'
-        },
-        'food-products': {
-            name: 'Food Products',
-            nameAr: 'منتجات غذائية',
-            category: 'foodProducts',
-            image: '/images/food_products_export_1769140230147.png',
-            gallery_images: [
-                '/images/food_products_export_1769140230147.png'
-            ],
-            gallery_videos: [],
-            emoji: '🍽️'
-        },
-        'alfalfa-hay': {
-            name: 'Alfalfa Hay',
-            nameAr: 'برسيم حجازي',
-            category: 'alfalfa',
-            image: '/images/alfalfa_hay_bales_1769140200169.png',
-            gallery_images: [
-                '/images/alfalfa_hay_bales_1769140200169.png'
-            ],
-            gallery_videos: [],
-            emoji: '🌿'
-        },
-        'premium-charcoal': {
-            name: 'Premium Charcoal',
-            nameAr: 'فحم ممتاز',
-            category: 'charcoal',
-            image: '/images/alfalfa_hay_bales_1769140200169.png',
-            gallery_images: [
-                '/images/alfalfa_hay_bales_1769140200169.png'
-            ],
-            gallery_videos: [],
-            emoji: '⚫'
-        },
-        'export-furniture': {
-            name: 'Export Furniture',
-            nameAr: 'موبيليا للتصدير',
-            category: 'furniture',
-            image: '/images/furniture_export_1769140215352.png',
-            gallery_images: [
-                '/images/furniture_export_1769140215352.png'
-            ],
-            gallery_videos: [],
-            emoji: '🪑'
-        },
-        'legumes-beans': {
-            name: 'Legumes & Beans',
-            nameAr: 'بقوليات',
-            category: 'legumes',
-            image: '/images/food_products_export_1769140230147.png',
-            gallery_images: [
-                '/images/food_products_export_1769140230147.png'
-            ],
-            gallery_videos: [],
-            emoji: '🫘'
-        }
-    };
+    if (loading) {
+        return (
+            <div className="min-h-screen flex items-center justify-center bg-white dark:bg-dark-900">
+                <div className="text-center">
+                    <div className="animate-spin rounded-full h-16 w-16 border-b-2 border-yellow-500 mx-auto"></div>
+                    <p className="mt-4 text-gray-600 dark:text-gray-400">{t('common.loading')}</p>
+                </div>
+            </div>
+        );
+    }
 
-    const product = productsData[productId] || productsData['fresh-crops'];
-    const productName = i18n.language === 'ar' ? product.nameAr : product.name;
+    if (error || !product) {
+        return (
+            <div className="min-h-screen flex items-center justify-center bg-white dark:bg-dark-900">
+                <div className="text-center">
+                    <div className="text-6xl mb-4">😔</div>
+                    <h2 className="text-2xl font-bold text-dark-900 dark:text-white mb-2">
+                        {t('common.error')}
+                    </h2>
+                    <p className="text-gray-600 dark:text-gray-400 mb-6">{error || 'المنتج غير موجود'}</p>
+                    <Link to="/products" className="btn-primary inline-block">
+                        {t('productDetail.backToProducts')}
+                    </Link>
+                </div>
+            </div>
+        );
+    }
 
-    const specifications = [1, 2, 3, 4];
-    const benefits = [1, 2, 3];
+    const productName = i18n.language === 'ar' ? product.name_ar : product.name_en;
+    const shortDescription = i18n.language === 'ar' ? product.short_description_ar : product.short_description_en;
+    const fullDescription = i18n.language === 'ar' ? product.description_ar : product.description_en;
+    const specifications = product.specifications || [];
+    const benefits = product.benefits || [];
+    const exportInfo = product.export_info || [];
+
+    // Prepare gallery media
+    const galleryImages = product.gallery_images && product.gallery_images.length > 0 
+        ? product.gallery_images 
+        : (product.image_url ? [product.image_url] : []);
+    const galleryVideos = product.gallery_videos || [];
 
     return (
         <div className="min-h-screen bg-white dark:bg-dark-900 transition-colors duration-300">
             <PageHeader
                 title={productName}
-                subtitle={t('productDetail.subtitle')}
-                description={t(`productDetail.${productId}.shortDesc`)}
-                backgroundImage={product.image}
+                subtitle={shortDescription || t('productDetail.subtitle')}
+                description={shortDescription}
+                backgroundImage={product.image_url}
             />
 
             {/* Product Overview */}
@@ -138,8 +106,8 @@ const ProductDetailPage = () => {
                             className="sticky top-24"
                         >
                             <MediaSlider
-                                images={product.gallery_images || [product.image]}
-                                videos={product.gallery_videos || []}
+                                images={galleryImages}
+                                videos={galleryVideos}
                                 productName={productName}
                             />
                             {product.emoji && (
@@ -155,38 +123,49 @@ const ProductDetailPage = () => {
                             whileInView={{ opacity: 1, x: 0 }}
                             viewport={{ once: true }}
                         >
-                            <div className="inline-block px-4 py-2 bg-yellow-100 dark:bg-yellow-900/30 text-yellow-600 dark:text-yellow-400 rounded-full text-sm font-semibold mb-4">
-                                {t(`products.categories.${product.category}`)}
-                            </div>
+                            {product.category_name && (
+                                <div className="inline-block px-4 py-2 bg-yellow-100 dark:bg-yellow-900/30 text-yellow-600 dark:text-yellow-400 rounded-full text-sm font-semibold mb-4">
+                                    {i18n.language === 'ar' ? product.category_name.ar : product.category_name.en}
+                                </div>
+                            )}
 
                             <h1 className="text-4xl font-bold mb-6 text-dark-900 dark:text-white">
                                 {productName}
                             </h1>
 
-                            <div className="prose prose-lg dark:prose-invert max-w-none mb-8">
-                                <p className="text-gray-600 dark:text-gray-300 leading-relaxed">
-                                    {t(`productDetail.${productId}.description`)}
-                                </p>
-                            </div>
+                            {fullDescription && (
+                                <div className="prose prose-lg dark:prose-invert max-w-none mb-8">
+                                    <p className="text-gray-600 dark:text-gray-300 leading-relaxed">
+                                        {fullDescription}
+                                    </p>
+                                </div>
+                            )}
 
                             {/* Specifications */}
-                            <div className="card-luxury dark:bg-dark-800 mb-6">
-                                <h3 className="text-2xl font-bold mb-4 text-dark-900 dark:text-white">
-                                    {t('productDetail.specifications')}
-                                </h3>
-                                <ul className="space-y-3">
-                                    {specifications.map((num) => (
-                                        <li key={num} className="flex items-start space-x-3 rtl:space-x-reverse">
-                                            <svg className="w-6 h-6 text-yellow-500 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
-                                            </svg>
-                                            <span className="text-gray-600 dark:text-gray-300">
-                                                {t(`productDetail.${productId}.specs.${num}`)}
-                                            </span>
-                                        </li>
-                                    ))}
-                                </ul>
-                            </div>
+                            {specifications.length > 0 && (
+                                <div className="card-luxury dark:bg-dark-800 mb-6">
+                                    <h3 className="text-2xl font-bold mb-4 text-dark-900 dark:text-white">
+                                        {t('productDetail.specifications')}
+                                    </h3>
+                                    <ul className="space-y-3">
+                                        {specifications.map((spec, index) => (
+                                            <li key={index} className="flex items-start space-x-3 rtl:space-x-reverse">
+                                                <svg className="w-6 h-6 text-yellow-500 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
+                                                </svg>
+                                                <div>
+                                                    <span className="font-semibold text-dark-900 dark:text-white">
+                                                        {i18n.language === 'ar' ? spec.key_ar : spec.key_en}:{' '}
+                                                    </span>
+                                                    <span className="text-gray-600 dark:text-gray-300">
+                                                        {i18n.language === 'ar' ? spec.value_ar : spec.value_en}
+                                                    </span>
+                                                </div>
+                                            </li>
+                                        ))}
+                                    </ul>
+                                </div>
+                            )}
 
                             {/* CTA Buttons */}
                             <div className="flex flex-col sm:flex-row gap-4">
@@ -209,64 +188,68 @@ const ProductDetailPage = () => {
             </section>
 
             {/* Benefits */}
-            <section className="section-padding bg-gray-50 dark:bg-dark-800">
-                <div className="container-custom">
-                    <motion.div
-                        initial={{ opacity: 0, y: 20 }}
-                        whileInView={{ opacity: 1, y: 0 }}
-                        viewport={{ once: true }}
-                        className="text-center mb-12"
-                    >
-                        <h2 className="text-3xl font-bold mb-4 text-dark-900 dark:text-white">
-                            {t('productDetail.benefits.title')}
-                        </h2>
-                    </motion.div>
-                    <div className="grid md:grid-cols-3 gap-8">
-                        {benefits.map((num, index) => (
-                            <motion.div
-                                key={num}
-                                initial={{ opacity: 0, y: 30 }}
-                                whileInView={{ opacity: 1, y: 0 }}
-                                viewport={{ once: true }}
-                                transition={{ delay: index * 0.1 }}
-                                className="card-luxury dark:bg-dark-900 text-center"
-                            >
-                                <div className="text-5xl mb-4">
-                                    {num === 1 ? '✓' : num === 2 ? '🌟' : '🚀'}
-                                </div>
-                                <h3 className="text-xl font-bold mb-3 text-dark-900 dark:text-white">
-                                    {t(`productDetail.${productId}.benefits.${num}.title`)}
-                                </h3>
-                                <p className="text-gray-600 dark:text-gray-300">
-                                    {t(`productDetail.${productId}.benefits.${num}.desc`)}
-                                </p>
-                            </motion.div>
-                        ))}
-                    </div>
-                </div>
-            </section>
-
-            {/* Export Information */}
-            <section className="section-padding">
-                <div className="container-custom max-w-4xl">
-                    <motion.div
-                        initial={{ opacity: 0, y: 20 }}
-                        whileInView={{ opacity: 1, y: 0 }}
-                        viewport={{ once: true }}
-                        className="card-luxury dark:bg-dark-800 border-l-4 border-yellow-500"
-                    >
-                        <h3 className="text-2xl font-bold mb-4 text-dark-900 dark:text-white flex items-center">
-                            <span className="text-3xl ml-3 rtl:ml-0 rtl:mr-3">🌍</span>
-                            {t('productDetail.exportInfo.title')}
-                        </h3>
-                        <div className="space-y-4 text-gray-600 dark:text-gray-300 leading-relaxed">
-                            {t(`productDetail.${productId}.exportInfo`, { returnObjects: true }).map((info, idx) => (
-                                <p key={idx}>{info}</p>
+            {benefits.length > 0 && (
+                <section className="section-padding bg-gray-50 dark:bg-dark-800">
+                    <div className="container-custom">
+                        <motion.div
+                            initial={{ opacity: 0, y: 20 }}
+                            whileInView={{ opacity: 1, y: 0 }}
+                            viewport={{ once: true }}
+                            className="text-center mb-12"
+                        >
+                            <h2 className="text-3xl font-bold mb-4 text-dark-900 dark:text-white">
+                                {t('productDetail.benefits.title')}
+                            </h2>
+                        </motion.div>
+                        <div className="grid md:grid-cols-3 gap-8">
+                            {benefits.map((benefit, index) => (
+                                <motion.div
+                                    key={index}
+                                    initial={{ opacity: 0, y: 30 }}
+                                    whileInView={{ opacity: 1, y: 0 }}
+                                    viewport={{ once: true }}
+                                    transition={{ delay: index * 0.1 }}
+                                    className="card-luxury dark:bg-dark-900 text-center"
+                                >
+                                    <div className="text-5xl mb-4">
+                                        {index === 0 ? '✓' : index === 1 ? '🌟' : '🚀'}
+                                    </div>
+                                    <h3 className="text-xl font-bold mb-3 text-dark-900 dark:text-white">
+                                        {i18n.language === 'ar' ? benefit.title_ar : benefit.title_en}
+                                    </h3>
+                                    <p className="text-gray-600 dark:text-gray-300">
+                                        {i18n.language === 'ar' ? benefit.desc_ar : benefit.desc_en}
+                                    </p>
+                                </motion.div>
                             ))}
                         </div>
-                    </motion.div>
-                </div>
-            </section>
+                    </div>
+                </section>
+            )}
+
+            {/* Export Information */}
+            {exportInfo.length > 0 && (
+                <section className="section-padding">
+                    <div className="container-custom max-w-4xl">
+                        <motion.div
+                            initial={{ opacity: 0, y: 20 }}
+                            whileInView={{ opacity: 1, y: 0 }}
+                            viewport={{ once: true }}
+                            className="card-luxury dark:bg-dark-800 border-l-4 border-yellow-500"
+                        >
+                            <h3 className="text-2xl font-bold mb-4 text-dark-900 dark:text-white flex items-center">
+                                <span className="text-3xl ml-3 rtl:ml-0 rtl:mr-3">🌍</span>
+                                {t('productDetail.exportInfo.title')}
+                            </h3>
+                            <div className="space-y-4 text-gray-600 dark:text-gray-300 leading-relaxed">
+                                {exportInfo.map((info, idx) => (
+                                    <p key={idx}>• {info}</p>
+                                ))}
+                            </div>
+                        </motion.div>
+                    </div>
+                </section>
+            )}
 
             {/* CTA Section */}
             <section className="section-padding bg-gradient-to-br from-yellow-500 to-yellow-600 text-white">

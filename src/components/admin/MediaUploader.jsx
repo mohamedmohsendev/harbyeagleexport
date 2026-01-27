@@ -44,13 +44,37 @@ const MediaUploader = ({
     };
 
     const handleFiles = (files) => {
-        const validFiles = files.filter(file => {
-            if (type === 'images') {
-                return file.type.startsWith('image/');
-            } else {
-                return file.type.startsWith('video/');
+        const validFiles = [];
+        const maxVideoSize = 1024 * 1024 * 1024; // 1GB in bytes
+        const maxImageSize = 10 * 1024 * 1024; // 10MB in bytes
+        
+        for (const file of files) {
+            // Check file type
+            if (type === 'images' && !file.type.startsWith('image/')) {
+                alert(`الملف "${file.name}" ليس صورة صالحة`);
+                continue;
             }
-        });
+            if (type === 'videos' && !file.type.startsWith('video/')) {
+                alert(`الملف "${file.name}" ليس فيديو صالح`);
+                continue;
+            }
+
+            // Check file size
+            if (type === 'videos' && file.size > maxVideoSize) {
+                alert(`الفيديو "${file.name}" كبير جداً. الحجم الأقصى: 1GB\nحجم الملف: ${formatSize(file.size)}`);
+                continue;
+            }
+            if (type === 'images' && file.size > maxImageSize) {
+                alert(`الصورة "${file.name}" كبيرة جداً. الحجم الأقصى: 10MB\nحجم الملف: ${formatSize(file.size)}`);
+                continue;
+            }
+
+            validFiles.push(file);
+        }
+
+        if (validFiles.length === 0) {
+            return;
+        }
 
         if (previews.length + validFiles.length > maxFiles) {
             alert(`يمكنك رفع ${maxFiles} ملفات كحد أقصى`);
@@ -165,8 +189,8 @@ const MediaUploader = ({
                     </div>
                     <p className="text-sm text-gray-500 dark:text-gray-400">
                         {type === 'images' 
-                            ? 'PNG, JPG, WEBP حتى 10MB'
-                            : 'MP4, WEBM, OGG أو روابط YouTube/Vimeo'}
+                            ? 'PNG, JPG, WEBP حتى 10MB لكل صورة'
+                            : 'MP4, WEBM, OGG حتى 1GB لكل فيديو، أو روابط YouTube/Vimeo'}
                     </p>
                     <p className="text-xs text-gray-400">
                         الحد الأقصى: {maxFiles} ملف
