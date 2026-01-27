@@ -224,7 +224,7 @@ const Hero = () => {
                         {[
                             { number: '10+', label: isRTL ? 'سنوات خبرة' : 'Years Experience' },
                             { number: '500+', label: isRTL ? 'عميل سعيد' : 'Happy Clients' },
-                            { number: '50+', label: isRTL ? 'دولة' : 'Countries' }
+                            { number: '100%', label: isRTL ? 'تغطية شاملة' : 'Nationwide Coverage' }
                         ].map((stat, index) => (
                             <motion.div
                                 key={index}

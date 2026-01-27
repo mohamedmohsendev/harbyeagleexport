@@ -4,7 +4,8 @@ import { motion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
 
 const Features = () => {
-    const { t } = useTranslation();
+    const { t, i18n } = useTranslation();
+    const isRTL = i18n.language === 'ar';
     const [ref, inView] = useInView({
         triggerOnce: true,
         threshold: 0.1
@@ -173,7 +174,7 @@ const Features = () => {
                                 >
                                     24/7
                                 </motion.div>
-                                <p className="text-gray-700 dark:text-gray-300 font-semibold">Support Available</p>
+                                <p className="text-gray-700 dark:text-gray-300 font-semibold">{isRTL ? 'دعم متاح 24/7' : 'Support Available 24/7'}</p>
                             </div>
                             <div className="text-center">
                                 <motion.div
@@ -184,7 +185,7 @@ const Features = () => {
                                 >
                                     100%
                                 </motion.div>
-                                <p className="text-gray-700 dark:text-gray-300 font-semibold">Customer Satisfaction</p>
+                                <p className="text-gray-700 dark:text-gray-300 font-semibold">{isRTL ? 'رضا العملاء' : 'Customer Satisfaction'}</p>
                             </div>
                             <div className="text-center">
                                 <motion.div
@@ -193,9 +194,9 @@ const Features = () => {
                                     animate={inView ? { scale: 1 } : { scale: 0 }}
                                     transition={{ delay: 1.2, type: "spring" }}
                                 >
-                                    50+
+                                    100%
                                 </motion.div>
-                                <p className="text-gray-700 dark:text-gray-300 font-semibold">Global Locations</p>
+                                <p className="text-gray-700 dark:text-gray-300 font-semibold">{isRTL ? 'تغطية شاملة' : 'Nationwide Coverage'}</p>
                             </div>
                         </div>
                     </div>
