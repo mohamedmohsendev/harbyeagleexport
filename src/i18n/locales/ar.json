@@ -1353,6 +1353,20 @@
             "messages": "الرسائل",
             "settings": "الإعدادات"
         },
+        "messages": {
+            "phone": "رقم الهاتف",
+            "message": "الرسالة",
+            "status": "الحالة",
+            "date": "التاريخ",
+            "read": "مقروءة",
+            "unread": "غير مقروءة"
+        },
+        "products": {
+            "name": "اسم المنتج",
+            "category": "الفئة",
+            "featured": "مميز",
+            "status": "الحالة"
+        },
         "logout": "تسجيل الخروج",
         "viewSite": "عرض الموقع"
     },
