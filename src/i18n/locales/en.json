@@ -76,6 +76,7 @@
         },
         "support": {
             "title": "24/7 Customer Support",
+            "title03": "Customer Support Around the Clock",
             "description": "Support team available around the clock to serve you in all languages"
         }
     },
@@ -318,6 +319,13 @@
     },
     "serviceDetail": {
         "subtitle": "Our Premium Services",
+        "stats": {
+            "title": "Our Statistics"
+        },
+        "whyChooseUs": {
+            "title": "Why Choose Us",
+            "subtitle": "We are the best choice for your logistics needs"
+        },
         "overview": {
             "title": "Overview"
         },
@@ -415,6 +423,38 @@
                 "10": {
                     "question": "What are your working hours?",
                     "answer": "We work 24/7 to receive shipments and inquiries"
+                }
+            },
+            "stats": {
+                "1": {
+                    "number": "+500",
+                    "label": "Flights per Month"
+                },
+                "2": {
+                    "number": "+100",
+                    "label": "Airports Worldwide"
+                },
+                "3": {
+                    "number": "99%",
+                    "label": "On-Time Delivery Rate"
+                },
+                "4": {
+                    "number": "24/7",
+                    "label": "Customer Service"
+                }
+            },
+            "whyChooseUs": {
+                "1": {
+                    "title": "Super Fast",
+                    "desc": "We guarantee fastest delivery times for urgent shipments"
+                },
+                "2": {
+                    "title": "Global Network",
+                    "desc": "We reach over 100 airports worldwide"
+                },
+                "3": {
+                    "title": "Live Tracking",
+                    "desc": "Track your shipment in real-time from pickup to delivery"
                 }
             },
             "shipmentTypes": {
@@ -534,6 +574,38 @@
                     "answer": "Yes, we provide warehouses for temporary storage when needed"
                 }
             },
+            "stats": {
+                "1": {
+                    "number": "+200",
+                    "label": "Trucks in Fleet"
+                },
+                "2": {
+                    "number": "+50",
+                    "label": "Cities Covered"
+                },
+                "3": {
+                    "number": "98%",
+                    "label": "Customer Satisfaction"
+                },
+                "4": {
+                    "number": "1000+",
+                    "label": "Shipments per Month"
+                }
+            },
+            "whyChooseUs": {
+                "1": {
+                    "title": "High Flexibility",
+                    "desc": "Flexible schedules to match your needs with 24/7 service"
+                },
+                "2": {
+                    "title": "Modern Fleet",
+                    "desc": "Modern trucks equipped with latest tracking technology"
+                },
+                "3": {
+                    "title": "Professional Drivers",
+                    "desc": "Team of professional drivers with extensive experience"
+                }
+            },
             "shipmentTypes": {
                 "title": "Road Freight Types",
                 "full-truck": {
@@ -649,6 +721,38 @@
                 "10": {
                     "question": "How is the cost calculated?",
                     "answer": "Based on container size, weight, destination, and cargo type"
+                }
+            },
+            "stats": {
+                "1": {
+                    "number": "+1000",
+                    "label": "Containers per Month"
+                },
+                "2": {
+                    "number": "+30",
+                    "label": "Ports Worldwide"
+                },
+                "3": {
+                    "number": "97%",
+                    "label": "On-Time Delivery Rate"
+                },
+                "4": {
+                    "number": "15+",
+                    "label": "Years of Experience"
+                }
+            },
+            "whyChooseUs": {
+                "1": {
+                    "title": "Competitive Prices",
+                    "desc": "Best rates for ocean freight with guaranteed quality"
+                },
+                "2": {
+                    "title": "Wide Port Network",
+                    "desc": "We reach over 30 major ports worldwide"
+                },
+                "3": {
+                    "title": "Complete Services",
+                    "desc": "From packing and loading to delivery and customs clearance"
                 }
             },
             "shipmentTypes": {
@@ -768,6 +872,38 @@
                     "answer": "We accept all international payment methods and letters of credit"
                 }
             },
+            "stats": {
+                "1": {
+                    "number": "+50",
+                    "label": "Countries We Export To"
+                },
+                "2": {
+                    "number": "+500",
+                    "label": "Export Operations per Month"
+                },
+                "3": {
+                    "number": "100%",
+                    "label": "Compliance with International Standards"
+                },
+                "4": {
+                    "number": "95%",
+                    "label": "Success Rate"
+                }
+            },
+            "whyChooseUs": {
+                "1": {
+                    "title": "Extensive Experience",
+                    "desc": "Years of experience in exporting products worldwide"
+                },
+                "2": {
+                    "title": "Global Network",
+                    "desc": "Strong relationships with importers in over 50 countries"
+                },
+                "3": {
+                    "title": "Comprehensive Support",
+                    "desc": "We help you at every step from documentation to delivery"
+                }
+            },
             "shipmentTypes": {
                 "title": "Export Types",
                 "agricultural": {
@@ -885,6 +1021,38 @@
                     "answer": "Yes, we provide complete reports on all procedures and fees"
                 }
             },
+            "stats": {
+                "1": {
+                    "number": "+2000",
+                    "label": "Clearances per Month"
+                },
+                "2": {
+                    "number": "98%",
+                    "label": "First-Time Success Rate"
+                },
+                "3": {
+                    "number": "24/7",
+                    "label": "Customer Support"
+                },
+                "4": {
+                    "number": "20+",
+                    "label": "Years of Experience"
+                }
+            },
+            "whyChooseUs": {
+                "1": {
+                    "title": "Fast Procedures",
+                    "desc": "We guarantee clearance of your shipments in shortest time possible"
+                },
+                "2": {
+                    "title": "Specialized Team",
+                    "desc": "Certified customs experts with over 20 years of experience"
+                },
+                "3": {
+                    "title": "Full Transparency",
+                    "desc": "We clarify all fees and procedures in advance with no surprises"
+                }
+            },
             "shipmentTypes": {
                 "title": "Customs Services Types",
                 "import": {
@@ -1000,6 +1168,38 @@
                 "10": {
                     "question": "Do you provide home pickup?",
                     "answer": "Yes, we provide pickup from anywhere"
+                }
+            },
+            "stats": {
+                "1": {
+                    "number": "+150",
+                    "label": "Vehicles in Fleet"
+                },
+                "2": {
+                    "number": "+27",
+                    "label": "Provinces Covered"
+                },
+                "3": {
+                    "number": "99%",
+                    "label": "Customer Satisfaction"
+                },
+                "4": {
+                    "number": "2000+",
+                    "label": "Deliveries per Month"
+                }
+            },
+            "whyChooseUs": {
+                "1": {
+                    "title": "Comprehensive Coverage",
+                    "desc": "We reach all provinces and cities in Egypt"
+                },
+                "2": {
+                    "title": "Speed and Reliability",
+                    "desc": "We guarantee on-time delivery with real-time tracking"
+                },
+                "3": {
+                    "title": "Affordable Prices",
+                    "desc": "Best rates for domestic transport with service quality"
                 }
             },
             "shipmentTypes": {
@@ -1148,6 +1348,17 @@
             "title": "Global Network",
             "subtitle": "We Reach Everywhere",
             "description": "Our global network ensures your shipments reach any destination",
+            "stats": {
+                "countries": "+200",
+                "countriesLabel": "Countries Worldwide",
+                "airports": "+100",
+                "airportsLabel": "Major Airports",
+                "ports": "+50",
+                "portsLabel": "Seaports",
+                "partners": "+500",
+                "partnersLabel": "Trusted Partners"
+            },
+            "regionsTitle": "Regions We Cover",
             "intro": {
                 "title": "Comprehensive Global Coverage",
                 "content": "With our extensive network of partners and agents in over 200 countries, we ensure your shipments reach anywhere in the world quickly and safely."
