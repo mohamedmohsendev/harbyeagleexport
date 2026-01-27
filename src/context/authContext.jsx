@@ -45,11 +45,11 @@ export const AuthProvider = ({ children }) => {
                 localStorage.setItem('adminUser', JSON.stringify(userData));
                 return { success: true };
             } else {
-                return { success: false, error: data.error || 'Invalid email or password' };
+                return { success: false, error: 'admin.signin.invalidCredentials' };
             }
         } catch (error) {
             console.error('Login error:', error);
-            return { success: false, error: 'Failed to connect to server' };
+            return { success: false, error: 'admin.signin.serverError' };
         }
     };
 

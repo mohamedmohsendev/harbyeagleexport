@@ -7,7 +7,7 @@
         "contact": "Contact Us"
     },
     "hero": {
-        "title": "Harby Eagle",
+        "title": "Harpy Eagle",
         "subtitle": "To Every Direction",
         "description": "Your trusted partner in shipping and export - We provide comprehensive shipping solutions by air, sea and land",
         "cta": "Explore Services"
@@ -15,7 +15,7 @@
     "about": {
         "subtitle": "Why Choose Us",
         "title": "We are a Professional Logistics and Shipping Agency",
-        "description": "Harby Eagle is one of the leading companies in the field of export and shipping (sea, air and land). In addition to customs clearance for all incoming and outgoing shipments. The company is also distinguished by having a large fleet of vehicles covering all areas of the republic.",
+        "description": "Harpy Eagle is a leading company in shipping and export, offering comprehensive services including air, sea and land freight, customs clearance, and domestic transport. We pride ourselves on delivering high-quality services to our clients worldwide.",
         "points": [
             "Beyond logistics, we move the world and revolutionize business",
             "Logistics through innovation, dedication and technology",
@@ -71,8 +71,8 @@
             "description": "Our aim is to optimize and improve your supply chain so that we can give you the best service"
         },
         "network": {
-            "title": "Comprehensive Local Coverage",
-            "description": "We cover all areas of the republic through our large fleet of vehicles"
+            "title": "Global Network",
+            "description": "We reach over 200 destinations worldwide through our extensive network"
         },
         "support": {
             "title": "24/7 Customer Support",
@@ -113,12 +113,10 @@
             "email": "Email",
             "phone": "Phone Number",
             "message": "Message",
-            "submit": "Send Message",
-            "successMessage": "Message sent successfully! We will contact you soon.",
-            "errorMessage": "Failed to send message. Please try again."
+            "submit": "Send"
         },
         "callLabel": "Free Call",
-        "callNumber": "01205580247"
+        "callNumber": "1 234 567 8910"
     },
     "footer": {
         "description": "Your trusted partner in shipping and export",
@@ -283,7 +281,7 @@
                 "label": "Countries Served"
             },
             "clients": {
-                "value": "500+",
+                "value": "1000+",
                 "label": "Happy Clients"
             },
             "shipments": {
@@ -335,13 +333,6 @@
         "cta": {
             "title": "Ready to Get Started?",
             "subtitle": "Contact us today for a free quote"
-        },
-        "stats": {
-            "title": "Our Achievements in Numbers"
-        },
-        "whyChooseUs": {
-            "title": "Why Choose Us",
-            "subtitle": "We provide the best shipping services in the region"
         },
         "airFreight": {
             "overview": [
@@ -424,38 +415,6 @@
                 "10": {
                     "question": "What are your working hours?",
                     "answer": "We work 24/7 to receive shipments and inquiries"
-                }
-            },
-            "stats": {
-                "1": {
-                    "number": "10000+",
-                    "label": "Air Shipments Annually"
-                },
-                "2": {
-                    "number": "98%",
-                    "label": "On-Time Delivery Rate"
-                },
-                "3": {
-                    "number": "50+",
-                    "label": "Countries Served"
-                },
-                "4": {
-                    "number": "24/7",
-                    "label": "Customer Support"
-                }
-            },
-            "whyChooseUs": {
-                "1": {
-                    "title": "Extensive Experience",
-                    "desc": "Over 10 years of experience in air freight services"
-                },
-                "2": {
-                    "title": "Global Network",
-                    "desc": "Partnerships with the world's leading airlines"
-                },
-                "3": {
-                    "title": "Competitive Pricing",
-                    "desc": "Best prices with highest quality service"
                 }
             },
             "shipmentTypes": {
@@ -575,38 +534,6 @@
                     "answer": "Yes, we provide warehouses for temporary storage when needed"
                 }
             },
-            "stats": {
-                "1": {
-                    "number": "5000+",
-                    "label": "Road Shipments Monthly"
-                },
-                "2": {
-                    "number": "99%",
-                    "label": "Customer Satisfaction"
-                },
-                "3": {
-                    "number": "200+",
-                    "label": "Trucks in Fleet"
-                },
-                "4": {
-                    "number": "100%",
-                    "label": "Insured Shipments"
-                }
-            },
-            "whyChooseUs": {
-                "1": {
-                    "title": "Modern Fleet",
-                    "desc": "Modern trucks equipped with latest technology"
-                },
-                "2": {
-                    "title": "Professional Drivers",
-                    "desc": "Team of experienced and skilled drivers"
-                },
-                "3": {
-                    "title": "Wide Coverage",
-                    "desc": "We reach all cities and provinces"
-                }
-            },
             "shipmentTypes": {
                 "title": "Road Freight Types",
                 "full-truck": {
@@ -722,38 +649,6 @@
                 "10": {
                     "question": "How is the cost calculated?",
                     "answer": "Based on container size, weight, destination, and cargo type"
-                }
-            },
-            "stats": {
-                "1": {
-                    "number": "2000+",
-                    "label": "Containers Annually"
-                },
-                "2": {
-                    "number": "95%",
-                    "label": "Safe Delivery Rate"
-                },
-                "3": {
-                    "number": "30+",
-                    "label": "Major Ports"
-                },
-                "4": {
-                    "number": "15+",
-                    "label": "Years Experience"
-                }
-            },
-            "whyChooseUs": {
-                "1": {
-                    "title": "Cost Effective",
-                    "desc": "Best prices for large and heavy shipments"
-                },
-                "2": {
-                    "title": "High Reliability",
-                    "desc": "Partnerships with world's leading shipping lines"
-                },
-                "3": {
-                    "title": "Complete Services",
-                    "desc": "From loading to delivery with customs clearance"
                 }
             },
             "shipmentTypes": {
@@ -873,38 +768,6 @@
                     "answer": "We accept all international payment methods and letters of credit"
                 }
             },
-            "stats": {
-                "1": {
-                    "number": "50+",
-                    "label": "Countries We Export To"
-                },
-                "2": {
-                    "number": "1000+",
-                    "label": "Products Exported"
-                },
-                "3": {
-                    "number": "100%",
-                    "label": "International Standards Compliance"
-                },
-                "4": {
-                    "number": "20+",
-                    "label": "Trade Partners"
-                }
-            },
-            "whyChooseUs": {
-                "1": {
-                    "title": "Export Expertise",
-                    "desc": "Specialized team in export procedures and documentation"
-                },
-                "2": {
-                    "title": "Wide Network",
-                    "desc": "Strong relationships with importers worldwide"
-                },
-                "3": {
-                    "title": "Complete Support",
-                    "desc": "Full assistance from start to product arrival"
-                }
-            },
             "shipmentTypes": {
                 "title": "Export Types",
                 "agricultural": {
@@ -1020,38 +883,6 @@
                 "10": {
                     "question": "Do you provide detailed reports?",
                     "answer": "Yes, we provide complete reports on all procedures and fees"
-                }
-            },
-            "stats": {
-                "1": {
-                    "number": "3000+",
-                    "label": "Shipments Cleared Annually"
-                },
-                "2": {
-                    "number": "24",
-                    "label": "Average Clearance Hours"
-                },
-                "3": {
-                    "number": "100%",
-                    "label": "Legal Compliance"
-                },
-                "4": {
-                    "number": "15+",
-                    "label": "Customs Experts"
-                }
-            },
-            "whyChooseUs": {
-                "1": {
-                    "title": "Specialized Experts",
-                    "desc": "Team of experts in customs procedures"
-                },
-                "2": {
-                    "title": "Fast Processing",
-                    "desc": "Quick and efficient clearance for all shipment types"
-                },
-                "3": {
-                    "title": "Full Transparency",
-                    "desc": "Clear explanation of all fees and procedures upfront"
                 }
             },
             "shipmentTypes": {
@@ -1171,38 +1002,6 @@
                     "answer": "Yes, we provide pickup from anywhere"
                 }
             },
-            "stats": {
-                "1": {
-                    "number": "8000+",
-                    "label": "Domestic Shipments Monthly"
-                },
-                "2": {
-                    "number": "99%",
-                    "label": "On-Time Delivery Rate"
-                },
-                "3": {
-                    "number": "100%",
-                    "label": "Nationwide Coverage"
-                },
-                "4": {
-                    "number": "24/7",
-                    "label": "Continuous Service"
-                }
-            },
-            "whyChooseUs": {
-                "1": {
-                    "title": "Fast Delivery",
-                    "desc": "Same-day delivery service for major cities"
-                },
-                "2": {
-                    "title": "Live Tracking",
-                    "desc": "Track your shipment in real-time via GPS"
-                },
-                "3": {
-                    "title": "High Flexibility",
-                    "desc": "Flexible schedules to suit your specific needs"
-                }
-            },
             "shipmentTypes": {
                 "title": "Domestic Transport Types",
                 "express": {
@@ -1262,7 +1061,9 @@
             "password": "Password",
             "signIn": "Sign In",
             "signingIn": "Signing in...",
-            "backToHome": "Back to Home"
+            "backToHome": "Back to Home",
+            "invalidCredentials": "Invalid email or password",
+            "serverError": "Failed to connect to server"
         },
         "dashboard": {
             "welcome": "Welcome to Dashboard",
@@ -1274,11 +1075,7 @@
                 "visitors": "Visitors"
             },
             "recentInquiries": "Recent Inquiries",
-            "quickActions": "Quick Actions",
-            "addProduct": "Add Product",
-            "addCategory": "Add Category",
-            "viewMessages": "View Messages",
-            "settings": "Settings"
+            "quickActions": "Quick Actions"
         },
         "menu": {
             "dashboard": "Dashboard",
@@ -1348,53 +1145,42 @@
             }
         },
         "network": {
-            "title": "Local Distribution Network",
-            "subtitle": "We Cover All Areas of the Republic",
-            "description": "Our large fleet ensures your shipments reach all governorates",
+            "title": "Global Network",
+            "subtitle": "We Reach Everywhere",
+            "description": "Our global network ensures your shipments reach any destination",
             "intro": {
-                "title": "Harby Eagle - Comprehensive Coverage of All Republic Areas",
-                "content": "Harby Eagle is one of the leading companies in the field of export and shipping (sea, air and land). In addition to customs clearance for all incoming and outgoing shipments. The company is also distinguished by having a large fleet of vehicles covering all areas of the republic."
+                "title": "Comprehensive Global Coverage",
+                "content": "With our extensive network of partners and agents in over 200 countries, we ensure your shipments reach anywhere in the world quickly and safely."
             },
-            "stats": {
-                "countries": "24/7 Support Available",
-                "countriesLabel": "Customer Service",
-                "airports": "100% Customer Satisfaction",
-                "airportsLabel": "Service Quality",
-                "ports": "100%",
-                "portsLabel": "Nationwide Coverage",
-                "partners": "200+",
-                "partnersLabel": "Vehicles in Fleet"
-            },
-            "regionsTitle": "Coverage Areas in the Republic",
             "regions": {
                 "middleEast": {
-                    "title": "Greater Cairo",
-                    "desc": "Comprehensive coverage for Cairo, Giza and Qalyubia"
+                    "title": "Middle East",
+                    "desc": "Comprehensive coverage for all Middle East and North Africa countries"
                 },
                 "asia": {
-                    "title": "Alexandria & North Coast",
-                    "desc": "Fast shipping services to North Coast governorates"
+                    "title": "Asia",
+                    "desc": "Strong network throughout the Asian continent"
                 },
                 "europe": {
-                    "title": "Delta Region",
-                    "desc": "Complete coverage of Delta governorates"
+                    "title": "Europe",
+                    "desc": "Fast access to all European countries"
                 },
                 "africa": {
-                    "title": "Upper Egypt",
-                    "desc": "Reliable services to all Upper Egypt governorates"
+                    "title": "Africa",
+                    "desc": "Reliable shipping services across the African continent"
                 },
                 "americas": {
-                    "title": "Canal & Red Sea",
-                    "desc": "Comprehensive coverage of Canal and Red Sea area"
+                    "title": "Americas",
+                    "desc": "Comprehensive coverage for North and South America"
                 },
                 "oceania": {
-                    "title": "New Valley & Oases",
-                    "desc": "Shipping services to all New Valley areas"
+                    "title": "Oceania",
+                    "desc": "Shipping services to Australia, New Zealand and the islands"
                 }
             },
             "cta": {
                 "title": "Where Do You Want to Ship?",
-                "subtitle": "We reach anywhere in the republic"
+                "subtitle": "We reach anywhere you want in the world"
             }
         },
         "support": {
