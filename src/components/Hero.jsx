@@ -192,7 +192,7 @@ const Hero = () => {
                             className="group relative inline-block border-2 border-yellow-500 text-yellow-400 px-10 py-4 font-bold text-lg uppercase tracking-wider overflow-hidden gold-glow"
                             style={{ fontFamily: 'Oswald, sans-serif' }}
                         >
-                            <span className="relative z-10 group-hover:text-dark-900 transition-colors duration-300">
+                            <span className="relative z-10 group-hover:text-white transition-colors duration-300">
                                 {t('hero.cta')}
                             </span>
                             <motion.div
