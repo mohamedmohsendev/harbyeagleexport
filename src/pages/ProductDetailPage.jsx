@@ -2,6 +2,7 @@ import { useParams, Link, useNavigate } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { motion } from 'framer-motion';
 import PageHeader from '../components/shared/PageHeader';
+import MediaSlider from '../components/shared/MediaSlider';
 
 const ProductDetailPage = () => {
     const { productId } = useParams();
@@ -24,6 +25,11 @@ const ProductDetailPage = () => {
             nameAr: 'محاصيل طازجة',
             category: 'freshCrops',
             image: '/images/fresh_vegetables_export_1769140182299.png',
+            gallery_images: [
+                '/images/fresh_vegetables_export_1769140182299.png',
+                '/images/food_products_export_1769140230147.png'
+            ],
+            gallery_videos: [],
             emoji: '🌾'
         },
         'fresh-vegetables': {
@@ -31,6 +37,10 @@ const ProductDetailPage = () => {
             nameAr: 'خضروات طازجة',
             category: 'vegetables',
             image: '/images/fresh_vegetables_export_1769140182299.png',
+            gallery_images: [
+                '/images/fresh_vegetables_export_1769140182299.png'
+            ],
+            gallery_videos: [],
             emoji: '🥬'
         },
         'fresh-fruits': {
@@ -38,6 +48,10 @@ const ProductDetailPage = () => {
             nameAr: 'فواكه طازجة',
             category: 'vegetables',
             image: '/images/fresh_vegetables_export_1769140182299.png',
+            gallery_images: [
+                '/images/fresh_vegetables_export_1769140182299.png'
+            ],
+            gallery_videos: [],
             emoji: '🍎'
         },
         'food-products': {
@@ -45,6 +59,10 @@ const ProductDetailPage = () => {
             nameAr: 'منتجات غذائية',
             category: 'foodProducts',
             image: '/images/food_products_export_1769140230147.png',
+            gallery_images: [
+                '/images/food_products_export_1769140230147.png'
+            ],
+            gallery_videos: [],
             emoji: '🍽️'
         },
         'alfalfa-hay': {
@@ -52,6 +70,10 @@ const ProductDetailPage = () => {
             nameAr: 'برسيم حجازي',
             category: 'alfalfa',
             image: '/images/alfalfa_hay_bales_1769140200169.png',
+            gallery_images: [
+                '/images/alfalfa_hay_bales_1769140200169.png'
+            ],
+            gallery_videos: [],
             emoji: '🌿'
         },
         'premium-charcoal': {
@@ -59,6 +81,10 @@ const ProductDetailPage = () => {
             nameAr: 'فحم ممتاز',
             category: 'charcoal',
             image: '/images/alfalfa_hay_bales_1769140200169.png',
+            gallery_images: [
+                '/images/alfalfa_hay_bales_1769140200169.png'
+            ],
+            gallery_videos: [],
             emoji: '⚫'
         },
         'export-furniture': {
@@ -66,6 +92,10 @@ const ProductDetailPage = () => {
             nameAr: 'موبيليا للتصدير',
             category: 'furniture',
             image: '/images/furniture_export_1769140215352.png',
+            gallery_images: [
+                '/images/furniture_export_1769140215352.png'
+            ],
+            gallery_videos: [],
             emoji: '🪑'
         },
         'legumes-beans': {
@@ -73,6 +103,10 @@ const ProductDetailPage = () => {
             nameAr: 'بقوليات',
             category: 'legumes',
             image: '/images/food_products_export_1769140230147.png',
+            gallery_images: [
+                '/images/food_products_export_1769140230147.png'
+            ],
+            gallery_videos: [],
             emoji: '🫘'
         }
     };
@@ -96,23 +130,23 @@ const ProductDetailPage = () => {
             <section className="section-padding">
                 <div className="container-custom">
                     <div className="grid lg:grid-cols-2 gap-12 items-start">
-                        {/* Product Image */}
+                        {/* Product Media Gallery */}
                         <motion.div
                             initial={{ opacity: 0, x: -50 }}
                             whileInView={{ opacity: 1, x: 0 }}
                             viewport={{ once: true }}
                             className="sticky top-24"
                         >
-                            <div className="relative rounded-2xl overflow-hidden bg-gradient-to-br from-yellow-50 to-yellow-100 dark:from-yellow-900/10 dark:to-yellow-800/10 p-8">
-                                <img
-                                    src={product.image}
-                                    alt={productName}
-                                    className="w-full h-auto object-contain"
-                                />
-                                <div className="absolute top-6 right-6 rtl:right-auto rtl:left-6 w-16 h-16 bg-white/90 dark:bg-dark-900/90 backdrop-blur-sm rounded-full flex items-center justify-center shadow-lg text-4xl">
+                            <MediaSlider
+                                images={product.gallery_images || [product.image]}
+                                videos={product.gallery_videos || []}
+                                productName={productName}
+                            />
+                            {product.emoji && (
+                                <div className="absolute top-6 right-6 rtl:right-auto rtl:left-6 w-16 h-16 bg-white/90 dark:bg-dark-900/90 backdrop-blur-sm rounded-full flex items-center justify-center shadow-lg text-4xl z-20 pointer-events-none">
                                     {product.emoji}
                                 </div>
-                            </div>
+                            )}
                         </motion.div>
 
                         {/* Product Info */}

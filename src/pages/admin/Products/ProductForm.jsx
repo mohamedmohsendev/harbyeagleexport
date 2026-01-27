@@ -4,6 +4,7 @@ import { useTranslation } from 'react-i18next';
 import { motion } from 'framer-motion';
 import { getProduct, createProduct, updateProduct } from '../../../api/products';
 import { getCategories } from '../../../api/categories';
+import MediaUploader from '../../../components/admin/MediaUploader';
 
 const ProductForm = () => {
     const { t, i18n } = useTranslation();
@@ -22,6 +23,8 @@ const ProductForm = () => {
         short_description_ar: '',
         short_description_en: '',
         image_url: '',
+        gallery_images: [],
+        gallery_videos: [],
         is_featured: false,
         is_active: true,
         specifications: [],
@@ -55,7 +58,9 @@ const ProductForm = () => {
                 ...result.data,
                 specifications: result.data.specifications || [],
                 benefits: result.data.benefits || [],
-                export_info: result.data.export_info || []
+                export_info: result.data.export_info || [],
+                gallery_images: result.data.gallery_images || [],
+                gallery_videos: result.data.gallery_videos || []
             });
         } else {
             setError(result.error);
@@ -368,6 +373,30 @@ const ProductForm = () => {
                                 />
                             )}
                         </div>
+
+                        {/* Gallery Images */}
+                        <MediaUploader
+                            media={formData.gallery_images.map(url => ({ url, isUrl: true, name: url.split('/').pop() }))}
+                            onChange={(media) => {
+                                const urls = media.map(item => item.url);
+                                setFormData(prev => ({ ...prev, gallery_images: urls }));
+                            }}
+                            type="images"
+                            maxFiles={10}
+                            label="معرض الصور (صور إضافية)"
+                        />
+
+                        {/* Gallery Videos */}
+                        <MediaUploader
+                            media={formData.gallery_videos.map(url => ({ url, isUrl: true, name: url.split('/').pop(), type: 'video/url' }))}
+                            onChange={(media) => {
+                                const urls = media.map(item => item.url);
+                                setFormData(prev => ({ ...prev, gallery_videos: urls }));
+                            }}
+                            type="videos"
+                            maxFiles={5}
+                            label="معرض الفيديوهات (YouTube, Vimeo, أو روابط مباشرة)"
+                        />
                     </div>
 
                     {/* Specifications */}

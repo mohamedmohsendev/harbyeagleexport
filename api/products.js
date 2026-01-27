@@ -72,7 +72,8 @@ export default async function handler(req, res) {
                     name_ar, name_en, slug, category_id, emoji,
                     description_ar, description_en,
                     short_description_ar, short_description_en,
-                    image_url, is_featured = false, is_active = true,
+                    image_url, gallery_images = [], gallery_videos = [],
+                    is_featured = false, is_active = true,
                     specifications = [], benefits = [], export_info = []
                 } = req.body;
 
@@ -83,11 +84,14 @@ export default async function handler(req, res) {
                         name_ar, name_en, slug, category_id, emoji,
                         description_ar, description_en,
                         short_description_ar, short_description_en,
-                        image_url, is_featured, is_active,
+                        image_url, gallery_images, gallery_videos,
+                        is_featured, is_active,
                         specifications, benefits, export_info
-                    ) VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12, $13, $14, $15) RETURNING *`,
+                    ) VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12, $13, $14, $15, $16, $17) RETURNING *`,
                     [name_ar, name_en, slug, category_id, emoji, description_ar, description_en,
-                        short_description_ar, short_description_en, image_url, is_featured, is_active,
+                        short_description_ar, short_description_en, image_url,
+                        gallery_images, gallery_videos,
+                        is_featured, is_active,
                         JSON.stringify(specifications), JSON.stringify(benefits), JSON.stringify(export_info)]
                 );
 
@@ -109,7 +113,8 @@ export default async function handler(req, res) {
                     name_ar, name_en, category_id, emoji,
                     description_ar, description_en,
                     short_description_ar, short_description_en,
-                    image_url, is_featured, is_active,
+                    image_url, gallery_images, gallery_videos,
+                    is_featured, is_active,
                     specifications, benefits, export_info
                 } = req.body;
 
@@ -120,12 +125,14 @@ export default async function handler(req, res) {
                         name_ar = $1, name_en = $2, category_id = $3, emoji = $4,
                         description_ar = $5, description_en = $6,
                         short_description_ar = $7, short_description_en = $8,
-                        image_url = $9, is_featured = $10, is_active = $11,
-                        specifications = $12, benefits = $13, export_info = $14,
+                        image_url = $9, gallery_images = $10, gallery_videos = $11,
+                        is_featured = $12, is_active = $13,
+                        specifications = $14, benefits = $15, export_info = $16,
                         updated_at = CURRENT_TIMESTAMP
-                    WHERE id = $15 RETURNING *`,
+                    WHERE id = $17 RETURNING *`,
                     [name_ar, name_en, category_id, emoji, description_ar, description_en,
                         short_description_ar, short_description_en, image_url,
+                        gallery_images || [], gallery_videos || [],
                         is_featured, is_active,
                         JSON.stringify(specifications || []),
                         JSON.stringify(benefits || []),
