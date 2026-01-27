@@ -54,15 +54,24 @@ const ProductForm = () => {
         setLoading(true);
         const result = await getProduct(id);
         if (result.success) {
-            const productData = result.data;
-            setFormData({
-                ...productData,
-                specifications: Array.isArray(productData.specifications) ? productData.specifications : [],
-                benefits: Array.isArray(productData.benefits) ? productData.benefits : [],
-                export_info: Array.isArray(productData.export_info) ? productData.export_info : [],
-                gallery_images: Array.isArray(productData.gallery_images) ? productData.gallery_images : [],
-                gallery_videos: Array.isArray(productData.gallery_videos) ? productData.gallery_videos : []
-            });
+            console.log('Product data loaded:', result.data);
+            
+            const productData = {
+                ...result.data,
+                specifications: Array.isArray(result.data.specifications) ? result.data.specifications : [],
+                benefits: Array.isArray(result.data.benefits) ? result.data.benefits : [],
+                export_info: Array.isArray(result.data.export_info) ? result.data.export_info : [],
+                gallery_images: Array.isArray(result.data.gallery_images) ? result.data.gallery_images : [],
+                gallery_videos: Array.isArray(result.data.gallery_videos) ? result.data.gallery_videos : [],
+                category_id: result.data.category_id || '',
+                emoji: result.data.emoji || '',
+                image_url: result.data.image_url || '',
+                is_featured: Boolean(result.data.is_featured),
+                is_active: Boolean(result.data.is_active)
+            };
+            
+            console.log('Setting form data:', productData);
+            setFormData(productData);
         } else {
             setError(result.error);
         }
@@ -354,25 +363,22 @@ const ProductForm = () => {
                             </div>
                         </div>
 
-                        <div>
-                            <label className="block text-sm font-semibold text-gray-700 dark:text-gray-300 mb-2">
-                                رابط الصورة
-                            </label>
-                            <input
-                                type="url"
-                                name="image_url"
-                                value={formData.image_url}
-                                onChange={handleChange}
-                                placeholder="/images/..."
-                                className="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-white dark:bg-dark-900 text-dark-900 dark:text-white focus:ring-2 focus:ring-yellow-500 focus:border-transparent"
+                        {/* Main Product Image */}
+                        <div className="space-y-2">
+                            <MediaUploader
+                                media={formData.image_url ? [{ 
+                                    url: formData.image_url, 
+                                    isUrl: true, 
+                                    name: formData.image_url.split('/').pop() 
+                                }] : []}
+                                onChange={(media) => {
+                                    const url = media.length > 0 ? media[0].url : '';
+                                    setFormData(prev => ({ ...prev, image_url: url }));
+                                }}
+                                type="images"
+                                maxFiles={1}
+                                label="الصورة الرئيسية للمنتج *"
                             />
-                            {formData.image_url && (
-                                <img
-                                    src={formData.image_url}
-                                    alt="Preview"
-                                    className="mt-3 w-48 h-48 object-cover rounded-lg"
-                                />
-                            )}
                         </div>
 
                         {/* Gallery Images */}

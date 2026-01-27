@@ -53,9 +53,22 @@ export const createMessage = async (messageData) => {
  */
 export const markMessageAsRead = async (id) => {
     try {
-        const response = await fetch(`${API_URL}/messages/${id}/read`, {
+        // Try with action query parameter first
+        let response = await fetch(`${API_URL}/messages/${id}?action=read`, {
             method: 'PUT',
         });
+        
+        // If that fails, try with body
+        if (!response.ok) {
+            response = await fetch(`${API_URL}/messages/${id}`, {
+                method: 'PUT',
+                headers: {
+                    'Content-Type': 'application/json',
+                },
+                body: JSON.stringify({ is_read: true }),
+            });
+        }
+        
         const data = await response.json();
         return data;
     } catch (error) {

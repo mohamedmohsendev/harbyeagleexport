@@ -75,15 +75,25 @@ const ProductDetailPage = () => {
     const productName = i18n.language === 'ar' ? product.name_ar : product.name_en;
     const shortDescription = i18n.language === 'ar' ? product.short_description_ar : product.short_description_en;
     const fullDescription = i18n.language === 'ar' ? product.description_ar : product.description_en;
-    const specifications = product.specifications || [];
-    const benefits = product.benefits || [];
-    const exportInfo = product.export_info || [];
+    const specifications = Array.isArray(product.specifications) ? product.specifications : [];
+    const benefits = Array.isArray(product.benefits) ? product.benefits : [];
+    const exportInfo = Array.isArray(product.export_info) ? product.export_info : [];
 
-    // Prepare gallery media
-    const galleryImages = product.gallery_images && product.gallery_images.length > 0 
+    // Prepare gallery media - ensure they are arrays
+    const galleryImages = Array.isArray(product.gallery_images) && product.gallery_images.length > 0 
         ? product.gallery_images 
         : (product.image_url ? [product.image_url] : []);
-    const galleryVideos = product.gallery_videos || [];
+    const galleryVideos = Array.isArray(product.gallery_videos) ? product.gallery_videos : [];
+
+    // Debug logging
+    console.log('🖼️ ProductDetailPage - Product data:', {
+        id: product.id,
+        name: productName,
+        gallery_images: product.gallery_images,
+        gallery_videos: product.gallery_videos,
+        galleryImages,
+        galleryVideos
+    });
 
     return (
         <div className="min-h-screen bg-white dark:bg-dark-900 transition-colors duration-300">
@@ -109,6 +119,7 @@ const ProductDetailPage = () => {
                                 images={galleryImages}
                                 videos={galleryVideos}
                                 productName={productName}
+                                isFeatured={product.is_featured}
                             />
                             {product.emoji && (
                                 <div className="absolute top-6 right-6 rtl:right-auto rtl:left-6 w-16 h-16 bg-white/90 dark:bg-dark-900/90 backdrop-blur-sm rounded-full flex items-center justify-center shadow-lg text-4xl z-20 pointer-events-none">

@@ -84,6 +84,7 @@
         "subtitle": "Our Products",
         "title": "Exported Products",
         "description": "We export a wide range of high-quality agricultural and food products",
+        "featured": "Featured",
         "categories": {
             "freshCrops": "Fresh & Frozen Crops",
             "vegetables": "Vegetables & Fruits",
@@ -128,10 +129,12 @@
         "copyright": "© 2026 Harpy Eagle. All Rights Reserved.",
         "privacyPolicy": "Privacy Policy",
         "termsOfService": "Terms of Service",
-        "newsletter": {
-            "title": "Subscribe for offers and news",
-            "placeholder": "Enter your email",
-            "button": "Subscribe"
+        "quickContact": {
+            "title": "Have a Question? Contact Us Now!",
+            "subtitle": "Our team is ready to serve you 24/7",
+            "whatsapp": "WhatsApp",
+            "email": "Email",
+            "form": "Contact Form"
         }
     },
     "common": {
@@ -273,19 +276,23 @@
             }
         },
         "stats": {
+            "years": "Years of Experience",
+            "clients": "Happy Clients",
+            "countries": "Countries Served",
+            "shipments": "Successful Shipments",
             "experience": {
                 "value": "10+",
                 "label": "Years of Experience"
             },
-            "countries": {
-                "value": "50+",
-                "label": "Countries Served"
-            },
-            "clients": {
+            "clients_obj": {
                 "value": "1000+",
                 "label": "Happy Clients"
             },
-            "shipments": {
+            "countries_obj": {
+                "value": "50+",
+                "label": "Countries Served"
+            },
+            "shipments_obj": {
                 "value": "10000+",
                 "label": "Successful Shipments"
             }
@@ -1257,6 +1264,8 @@
         "back": "Back",
         "save": "Save",
         "cancel": "Cancel",
+        "active": "Active",
+        "inactive": "Inactive",
         "signin": {
             "title": "Admin Sign In",
             "subtitle": "Enter your credentials to access the dashboard",
@@ -1286,13 +1295,25 @@
             "status": "Status",
             "date": "Date",
             "read": "Read",
-            "unread": "Unread"
+            "unread": "Unread",
+            "replyWhatsApp": "Reply via WhatsApp",
+            "replyEmail": "Reply via Email",
+            "replyMessage": "Hello, thank you for contacting us",
+            "messageDetails": "Message Details",
+            "name": "Name",
+            "email": "Email",
+            "confirmDelete": "Are you sure you want to delete this message?"
         },
         "products": {
             "name": "Product Name",
             "category": "Category",
             "featured": "Featured",
-            "status": "Status"
+            "active": "Active",
+            "inactive": "Inactive",
+            "status": "Status",
+            "addNew": "Add New Product",
+            "edit": "Edit Product",
+            "delete": "Delete Product"
         },
         "menu": {
             "dashboard": "Dashboard",

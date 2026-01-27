@@ -3,7 +3,7 @@ import { useTranslation } from 'react-i18next';
 import { motion, AnimatePresence } from 'framer-motion';
 import { getProduct, createProduct, updateProduct } from '../../../api/products';
 import { getCategories } from '../../../api/categories';
-import ImageUpload from '../../../components/admin/ImageUpload';
+import MediaUploader from '../../../components/admin/MediaUploader';
 
 const ProductFormModal = ({ isOpen, productId, onClose, onSuccess }) => {
     const { t, i18n } = useTranslation();
@@ -20,6 +20,8 @@ const ProductFormModal = ({ isOpen, productId, onClose, onSuccess }) => {
         short_description_ar: '',
         short_description_en: '',
         image_url: '',
+        gallery_images: [],
+        gallery_videos: [],
         is_featured: false,
         is_active: true,
         specifications: [],
@@ -49,6 +51,8 @@ const ProductFormModal = ({ isOpen, productId, onClose, onSuccess }) => {
                     short_description_ar: '',
                     short_description_en: '',
                     image_url: '',
+                    gallery_images: [],
+                    gallery_videos: [],
                     is_featured: false,
                     is_active: true,
                     specifications: [],
@@ -70,12 +74,39 @@ const ProductFormModal = ({ isOpen, productId, onClose, onSuccess }) => {
         setLoading(true);
         const result = await getProduct(productId);
         if (result.success) {
-            setFormData({
+            console.log('Product data loaded:', result.data);
+            
+            // Prepare form data with proper defaults
+            const productData = {
                 ...result.data,
-                specifications: result.data.specifications || [],
-                benefits: result.data.benefits || [],
-                export_info: result.data.export_info || []
-            });
+                specifications: Array.isArray(result.data.specifications) ? result.data.specifications : [],
+                benefits: Array.isArray(result.data.benefits) ? result.data.benefits : [],
+                export_info: Array.isArray(result.data.export_info) ? result.data.export_info : [],
+                // Convert URL strings to media objects for MediaUploader
+                gallery_images: Array.isArray(result.data.gallery_images) 
+                    ? result.data.gallery_images.map(url => ({
+                        url,
+                        isUrl: true,
+                        name: url.split('/').pop()
+                    }))
+                    : [],
+                gallery_videos: Array.isArray(result.data.gallery_videos)
+                    ? result.data.gallery_videos.map(url => ({
+                        url,
+                        isUrl: true,
+                        name: url.split('/').pop(),
+                        type: 'video/url'
+                    }))
+                    : [],
+                category_id: result.data.category_id || '',
+                emoji: result.data.emoji || '',
+                image_url: result.data.image_url || '',
+                is_featured: Boolean(result.data.is_featured),
+                is_active: Boolean(result.data.is_active)
+            };
+            
+            console.log('Setting form data:', productData);
+            setFormData(productData);
         } else {
             setError(result.error);
         }
@@ -223,11 +254,20 @@ const ProductFormModal = ({ isOpen, productId, onClose, onSuccess }) => {
 
                         {/* Content */}
                         <div className="p-6">
-                            {error && (
-                                <div className="mb-6 p-4 bg-red-100 dark:bg-red-900/30 text-red-600 dark:text-red-400 rounded-lg">
-                                    {error}
+                            {loading && isEdit ? (
+                                <div className="flex items-center justify-center py-12">
+                                    <div className="text-center">
+                                        <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-yellow-500 mx-auto"></div>
+                                        <p className="mt-4 text-gray-600 dark:text-gray-400">جاري تحميل البيانات...</p>
+                                    </div>
                                 </div>
-                            )}
+                            ) : (
+                                <>
+                                    {error && (
+                                        <div className="mb-6 p-4 bg-red-100 dark:bg-red-900/30 text-red-600 dark:text-red-400 rounded-lg">
+                                            {error}
+                                        </div>
+                                    )}
 
                             <form onSubmit={handleSubmit} className="space-y-6">
                                 {/* Basic Info */}
@@ -305,11 +345,51 @@ const ProductFormModal = ({ isOpen, productId, onClose, onSuccess }) => {
                                     </div>
                                 </div>
 
-                                {/* Image Upload */}
-                                <ImageUpload
-                                    value={formData.image_url}
-                                    onChange={(url) => setFormData(prev => ({ ...prev, image_url: url }))}
-                                />
+                                {/* Main Product Image */}
+                                <div className="space-y-2">
+                                    <MediaUploader
+                                        media={formData.image_url ? [{ 
+                                            url: formData.image_url, 
+                                            isUrl: true, 
+                                            name: formData.image_url.split('/').pop() 
+                                        }] : []}
+                                        onChange={(media) => {
+                                            const url = media.length > 0 ? media[0].url : '';
+                                            setFormData(prev => ({ ...prev, image_url: url }));
+                                        }}
+                                        type="images"
+                                        maxFiles={1}
+                                        label="الصورة الرئيسية للمنتج *"
+                                    />
+                                </div>
+
+                                {/* Gallery Images */}
+                                <div className="space-y-2">
+                                    <MediaUploader
+                                        media={Array.isArray(formData.gallery_images) ? formData.gallery_images : []}
+                                        onChange={(media) => {
+                                            // Keep the full media objects (with file property) for upload
+                                            setFormData(prev => ({ ...prev, gallery_images: media }));
+                                        }}
+                                        type="images"
+                                        maxFiles={10}
+                                        label="معرض الصور (صور إضافية)"
+                                    />
+                                </div>
+
+                                {/* Gallery Videos */}
+                                <div className="space-y-2">
+                                    <MediaUploader
+                                        media={Array.isArray(formData.gallery_videos) ? formData.gallery_videos : []}
+                                        onChange={(media) => {
+                                            // Keep the full media objects (with file property) for upload
+                                            setFormData(prev => ({ ...prev, gallery_videos: media }));
+                                        }}
+                                        type="videos"
+                                        maxFiles={5}
+                                        label="معرض الفيديوهات (YouTube, Vimeo, أو روابط مباشرة)"
+                                    />
+                                </div>
 
                                 {/* Descriptions - Compact */}
                                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -420,6 +500,8 @@ const ProductFormModal = ({ isOpen, productId, onClose, onSuccess }) => {
                                     </button>
                                 </div>
                             </form>
+                            </>
+                            )}
                         </div>
                     </motion.div>
                 </div>

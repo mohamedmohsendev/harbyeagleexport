@@ -7,11 +7,11 @@
     "rewrites": [
         {
             "source": "/api/categories/:id",
-            "destination": "/api/categories"
+            "destination": "/api/categories?id=:id"
         },
         {
             "source": "/api/products/:id",
-            "destination": "/api/products"
+            "destination": "/api/products?id=:id"
         },
         {
             "source": "/api/messages/unread/count",
@@ -19,11 +19,11 @@
         },
         {
             "source": "/api/messages/:id/read",
-            "destination": "/api/messages?action=read"
+            "destination": "/api/messages?action=read&id=:id"
         },
         {
             "source": "/api/messages/:id",
-            "destination": "/api/messages"
+            "destination": "/api/messages?id=:id"
         },
         {
             "source": "/api/auth/login",

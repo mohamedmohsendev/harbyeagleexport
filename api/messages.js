@@ -57,6 +57,7 @@ export default async function handler(req, res) {
 
         // PUT mark message as read
         if (req.method === 'PUT' && id && action === 'read') {
+            console.log('📝 Marking message as read:', id);
             const result = await pool.query(
                 'UPDATE contact_messages SET is_read = true WHERE id = $1 RETURNING *',
                 [id]
@@ -66,7 +67,28 @@ export default async function handler(req, res) {
                 return res.status(404).json({ success: false, error: 'Message not found' });
             }
 
+            console.log('✅ Message marked as read:', result.rows[0]);
             return res.json({ success: true, data: result.rows[0] });
+        }
+
+        // PUT update message (general)
+        if (req.method === 'PUT' && id) {
+            console.log('📝 Updating message:', id, 'Body:', req.body);
+            const { is_read } = req.body;
+            
+            if (is_read !== undefined) {
+                const result = await pool.query(
+                    'UPDATE contact_messages SET is_read = $1 WHERE id = $2 RETURNING *',
+                    [is_read, id]
+                );
+
+                if (result.rows.length === 0) {
+                    return res.status(404).json({ success: false, error: 'Message not found' });
+                }
+
+                console.log('✅ Message updated:', result.rows[0]);
+                return res.json({ success: true, data: result.rows[0] });
+            }
         }
 
         // DELETE message

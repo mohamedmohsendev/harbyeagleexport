@@ -9,6 +9,7 @@ import ProductsList from './Products/ProductsList';
 import ProductForm from './Products/ProductForm';
 import MessagesList from './Messages/MessagesList';
 import Settings from './Settings/Settings';
+import NotificationsDropdown from '../../components/admin/NotificationsDropdown';
 import { getUnreadCount } from '../../api/messages';
 import { getProducts } from '../../api/products';
 import { getCategories } from '../../api/categories';
@@ -286,21 +287,11 @@ const AdminDashboard = () => {
                         </button>
 
                         <div className="flex items-center space-x-4 rtl:space-x-reverse">
-                            {/* Notifications */}
-                            <Link
-                                to="/admin/messages"
-                                className="relative p-2 hover:bg-gray-100 dark:hover:bg-dark-700 rounded-lg transition-colors"
-                                onClick={loadUnreadCount}
-                            >
-                                <svg className="w-6 h-6 text-gray-600 dark:text-gray-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9" />
-                                </svg>
-                                {unreadCount > 0 && (
-                                    <span className="absolute -top-1 -right-1 bg-red-500 text-white text-xs font-bold rounded-full w-5 h-5 flex items-center justify-center">
-                                        {unreadCount > 9 ? '9+' : unreadCount}
-                                    </span>
-                                )}
-                            </Link>
+                            {/* Notifications Dropdown */}
+                            <NotificationsDropdown 
+                                unreadCount={unreadCount} 
+                                onUpdate={loadUnreadCount}
+                            />
 
                             {/* Dark Mode Toggle */}
                             <button
@@ -349,7 +340,6 @@ const AdminDashboard = () => {
                         <Route path="products/edit/:id" element={<ProductForm />} />
                         <Route path="messages" element={<MessagesList />} />
                         <Route path="services" element={<div className="card-luxury dark:bg-dark-800"><h2 className="text-2xl font-bold text-dark-900 dark:text-white">{t('admin.menu.services')}</h2><p className="text-gray-600 dark:text-gray-400 mt-4">Services management coming soon...</p></div>} />
-                        <Route path="messages" element={<div className="card-luxury dark:bg-dark-800"><h2 className="text-2xl font-bold text-dark-900 dark:text-white">{t('admin.menu.messages')}</h2><p className="text-gray-600 dark:text-gray-400 mt-4">Messages management coming soon...</p></div>} />
                         <Route path="settings" element={<Settings />} />
                         <Route path="*" element={<Navigate to="/admin" replace />} />
                     </Routes>
