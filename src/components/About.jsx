@@ -115,8 +115,8 @@ const About = () => {
                             className="absolute -bottom-6 -left-6 bg-white dark:bg-dark-900 rounded-xl shadow-gold p-6 border-2 border-yellow-500/30"
                         >
                             <div className="text-center">
-                                <div className="text-4xl font-bold text-gradient-gold mb-1">10+</div>
-                                <div className="text-sm text-gray-600 dark:text-gray-300">Years Experience</div>
+                                <div className="text-4xl font-bold text-gradient-gold mb-1">{t('aboutPage.stats.experience.value')}</div>
+                                <div className="text-sm text-gray-600 dark:text-gray-300">{t('aboutPage.stats.experience.label')}</div>
                             </div>
                         </motion.div>
 
@@ -127,8 +127,8 @@ const About = () => {
                             className="absolute -top-6 -right-6 bg-white dark:bg-dark-900 rounded-xl shadow-gold p-6 border-2 border-yellow-500/30"
                         >
                             <div className="text-center">
-                                <div className="text-4xl font-bold text-gradient-gold mb-1">500+</div>
-                                <div className="text-sm text-gray-600 dark:text-gray-300">Happy Clients</div>
+                                <div className="text-4xl font-bold text-gradient-gold mb-1">{t('aboutPage.stats.clients.value')}</div>
+                                <div className="text-sm text-gray-600 dark:text-gray-300">{t('aboutPage.stats.clients.label')}</div>
                             </div>
                         </motion.div>
                     </motion.div>

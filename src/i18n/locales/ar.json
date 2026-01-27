@@ -286,10 +286,22 @@
             }
         },
         "stats": {
-            "years": "سنوات من الخبرة",
-            "clients": "عميل سعيد",
-            "countries": "دولة حول العالم",
-            "shipments": "شحنة ناجحة"
+            "experience": {
+                "value": "10+",
+                "label": "سنوات من الخبرة"
+            },
+            "countries": {
+                "value": "50+",
+                "label": "دولة حول العالم"
+            },
+            "clients": {
+                "value": "500+",
+                "label": "عميل سعيد"
+            },
+            "shipments": {
+                "value": "10000+",
+                "label": "شحنة ناجحة"
+            }
         },
         "timeline": {
             "title": "رحلتنا",
