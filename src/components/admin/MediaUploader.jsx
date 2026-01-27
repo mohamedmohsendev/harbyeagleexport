@@ -1,4 +1,4 @@
-import { useState, useRef } from 'react';
+import { useState, useRef, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 
 const MediaUploader = ({ 
@@ -11,6 +11,11 @@ const MediaUploader = ({
     const [dragActive, setDragActive] = useState(false);
     const [previews, setPreviews] = useState(media);
     const fileInputRef = useRef(null);
+
+    // Sync previews with media prop changes
+    useEffect(() => {
+        setPreviews(media);
+    }, [media]);
 
     const acceptTypes = type === 'images' 
         ? 'image/jpeg,image/png,image/webp,image/jpg'

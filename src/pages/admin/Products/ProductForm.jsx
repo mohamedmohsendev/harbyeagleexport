@@ -376,37 +376,41 @@ const ProductForm = () => {
                         </div>
 
                         {/* Gallery Images */}
-                        <MediaUploader
-                            media={(Array.isArray(formData.gallery_images) ? formData.gallery_images : []).map(url => ({ 
-                                url, 
-                                isUrl: true, 
-                                name: url.split('/').pop() 
-                            }))}
-                            onChange={(media) => {
-                                const urls = media.map(item => item.url);
-                                setFormData(prev => ({ ...prev, gallery_images: urls }));
-                            }}
-                            type="images"
-                            maxFiles={10}
-                            label="معرض الصور (صور إضافية)"
-                        />
+                        <div className="space-y-2">
+                            <MediaUploader
+                                media={(Array.isArray(formData.gallery_images) ? formData.gallery_images : []).map(url => ({ 
+                                    url, 
+                                    isUrl: true, 
+                                    name: url.split('/').pop() 
+                                }))}
+                                onChange={(media) => {
+                                    const urls = media.map(item => item.url);
+                                    setFormData(prev => ({ ...prev, gallery_images: urls }));
+                                }}
+                                type="images"
+                                maxFiles={10}
+                                label="معرض الصور (صور إضافية)"
+                            />
+                        </div>
 
                         {/* Gallery Videos */}
-                        <MediaUploader
-                            media={(Array.isArray(formData.gallery_videos) ? formData.gallery_videos : []).map(url => ({ 
-                                url, 
-                                isUrl: true, 
-                                name: url.split('/').pop(), 
-                                type: 'video/url' 
-                            }))}
-                            onChange={(media) => {
-                                const urls = media.map(item => item.url);
-                                setFormData(prev => ({ ...prev, gallery_videos: urls }));
-                            }}
-                            type="videos"
-                            maxFiles={5}
-                            label="معرض الفيديوهات (YouTube, Vimeo, أو روابط مباشرة)"
-                        />
+                        <div className="space-y-2">
+                            <MediaUploader
+                                media={(Array.isArray(formData.gallery_videos) ? formData.gallery_videos : []).map(url => ({ 
+                                    url, 
+                                    isUrl: true, 
+                                    name: url.split('/').pop(), 
+                                    type: 'video/url' 
+                                }))}
+                                onChange={(media) => {
+                                    const urls = media.map(item => item.url);
+                                    setFormData(prev => ({ ...prev, gallery_videos: urls }));
+                                }}
+                                type="videos"
+                                maxFiles={5}
+                                label="معرض الفيديوهات (YouTube, Vimeo, أو روابط مباشرة)"
+                            />
+                        </div>
                     </div>
 
                     {/* Specifications */}
