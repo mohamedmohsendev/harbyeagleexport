@@ -57,37 +57,40 @@ const Header = () => {
     ];
 
     const handleNavClick = (e, link) => {
-        // Close mobile menu first
-        setIsMobileMenuOpen(false);
+        e.preventDefault();
 
         // For home page sections, use smooth scroll
         if (isHomePage && link.section) {
-            e.preventDefault();
-            const element = document.querySelector(link.section);
-            if (element) {
-                element.scrollIntoView({ behavior: 'smooth' });
-            }
-            return;
-        }
-
-        // For contact link from other pages, navigate to home then scroll
-        if (!isHomePage && link.key === 'contact') {
-            e.preventDefault();
-            navigate('/');
+            setIsMobileMenuOpen(false);
             setTimeout(() => {
                 const element = document.querySelector(link.section);
                 if (element) {
                     element.scrollIntoView({ behavior: 'smooth' });
                 }
+            }, 300); // Wait for menu close animation
+            return;
+        }
+
+        // For contact link from other pages, navigate to home then scroll
+        if (!isHomePage && link.key === 'contact') {
+            setIsMobileMenuOpen(false);
+            setTimeout(() => {
+                navigate('/');
+                setTimeout(() => {
+                    const element = document.querySelector(link.section);
+                    if (element) {
+                        element.scrollIntoView({ behavior: 'smooth' });
+                    }
+                }, 100);
             }, 300);
             return;
         }
 
-        // For other links, let React Router handle navigation
-        if (link.href !== '/') {
-            e.preventDefault();
+        // For other links, navigate to the page
+        setIsMobileMenuOpen(false);
+        setTimeout(() => {
             navigate(link.href);
-        }
+        }, 300);
     };
 
     return (
