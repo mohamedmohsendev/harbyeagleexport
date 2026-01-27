@@ -1,9 +1,12 @@
 import { useState, useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 import { motion, AnimatePresence } from 'framer-motion';
+import { Link, useNavigate, useLocation } from 'react-router-dom';
 
 const Footer = () => {
     const { t } = useTranslation();
+    const navigate = useNavigate();
+    const location = useLocation();
     const [showScrollTop, setShowScrollTop] = useState(false);
 
     useEffect(() => {
@@ -14,19 +17,41 @@ const Footer = () => {
         return () => window.removeEventListener('scroll', handleScroll);
     }, []);
 
+    const handleNavigation = (href) => {
+        if (href.startsWith('#')) {
+            // If we're not on home page, navigate to home first
+            if (location.pathname !== '/') {
+                navigate('/');
+                // Wait for navigation then scroll
+                setTimeout(() => {
+                    const element = document.querySelector(href);
+                    if (element) {
+                        element.scrollIntoView({ behavior: 'smooth' });
+                    }
+                }, 100);
+            } else {
+                // Already on home page, just scroll
+                const element = document.querySelector(href);
+                if (element) {
+                    element.scrollIntoView({ behavior: 'smooth' });
+                }
+            }
+        }
+    };
+
     const quickLinks = [
-        { key: 'home', href: '#home' },
-        { key: 'about', href: '#about' },
-        { key: 'services', href: '#services' },
-        { key: 'products', href: '#products' },
+        { key: 'home', href: '/' },
+        { key: 'about', href: '/about' },
+        { key: 'services', href: '/services' },
+        { key: 'products', href: '/products' },
         { key: 'contact', href: '#contact' }
     ];
 
     const services = [
-        'airFreight',
-        'oceanFreight',
-        'roadFreight',
-        'customsClearance'
+        { key: 'airFreight', href: '/services/air-freight' },
+        { key: 'oceanFreight', href: '/services/ocean-freight' },
+        { key: 'roadFreight', href: '/services/road-freight' },
+        { key: 'customsClearance', href: '/services/customs-clearance' }
     ];
 
     const socialMedia = [
@@ -112,8 +137,8 @@ const Footer = () => {
                                     </svg>
                                     <span>{t('footer.quickContact.email') || 'بريد إلكتروني'}</span>
                                 </motion.a>
-                                <motion.a
-                                    href="#contact"
+                                <motion.button
+                                    onClick={() => handleNavigation('#contact')}
                                     whileHover={{ scale: 1.05 }}
                                     whileTap={{ scale: 0.95 }}
                                     className="px-8 py-4 bg-gradient-to-r from-yellow-500 to-yellow-600 rounded-full font-semibold shadow-lg hover:shadow-xl transition-all flex items-center space-x-2 rtl:space-x-reverse"
@@ -122,7 +147,7 @@ const Footer = () => {
                                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z" />
                                     </svg>
                                     <span>{t('footer.quickContact.form') || 'نموذج الاتصال'}</span>
-                                </motion.a>
+                                </motion.button>
                             </div>
                         </motion.div>
                     </div>
@@ -170,15 +195,27 @@ const Footer = () => {
                         <ul className="space-y-3">
                             {quickLinks.map((link) => (
                                 <li key={link.key}>
-                                    <a
-                                        href={link.href}
-                                        className="text-gray-400 hover:text-yellow-400 transition-colors flex items-center space-x-2 rtl:space-x-reverse group"
-                                    >
-                                        <svg className="w-4 h-4 group-hover:translate-x-1 rtl:group-hover:-translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
-                                        </svg>
-                                        <span>{t(`nav.${link.key}`)}</span>
-                                    </a>
+                                    {link.href.startsWith('#') ? (
+                                        <button
+                                            onClick={() => handleNavigation(link.href)}
+                                            className="text-gray-400 hover:text-yellow-400 transition-colors flex items-center space-x-2 rtl:space-x-reverse group"
+                                        >
+                                            <svg className="w-4 h-4 group-hover:translate-x-1 rtl:group-hover:-translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+                                            </svg>
+                                            <span>{t(`nav.${link.key}`)}</span>
+                                        </button>
+                                    ) : (
+                                        <Link
+                                            to={link.href}
+                                            className="text-gray-400 hover:text-yellow-400 transition-colors flex items-center space-x-2 rtl:space-x-reverse group"
+                                        >
+                                            <svg className="w-4 h-4 group-hover:translate-x-1 rtl:group-hover:-translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+                                            </svg>
+                                            <span>{t(`nav.${link.key}`)}</span>
+                                        </Link>
+                                    )}
                                 </li>
                             ))}
                         </ul>
@@ -189,16 +226,16 @@ const Footer = () => {
                         <h4 className="text-xl font-bold mb-6 text-gradient-gold">{t('footer.services')}</h4>
                         <ul className="space-y-3">
                             {services.map((service) => (
-                                <li key={service}>
-                                    <a
-                                        href="#services"
+                                <li key={service.key}>
+                                    <Link
+                                        to={service.href}
                                         className="text-gray-400 hover:text-yellow-400 transition-colors flex items-center space-x-2 rtl:space-x-reverse group"
                                     >
                                         <svg className="w-4 h-4 group-hover:translate-x-1 rtl:group-hover:-translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
                                         </svg>
-                                        <span>{t(`services.${service}.title`)}</span>
-                                    </a>
+                                        <span>{t(`services.${service.key}.title`)}</span>
+                                    </Link>
                                 </li>
                             ))}
                         </ul>
