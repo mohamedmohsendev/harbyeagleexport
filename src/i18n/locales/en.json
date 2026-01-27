@@ -1181,8 +1181,8 @@
                     "label": "On-Time Delivery Rate"
                 },
                 "3": {
-                    "number": "27",
-                    "label": "Provinces Covered"
+                    "number": "100%",
+                    "label": "Nationwide Coverage"
                 },
                 "4": {
                     "number": "24/7",
@@ -1360,8 +1360,8 @@
                 "countriesLabel": "Customer Service",
                 "airports": "100% Customer Satisfaction",
                 "airportsLabel": "Service Quality",
-                "ports": "27",
-                "portsLabel": "Governorates Covered",
+                "ports": "100%",
+                "portsLabel": "Nationwide Coverage",
                 "partners": "200+",
                 "partnersLabel": "Vehicles in Fleet"
             },

@@ -1,10 +1,21 @@
-import { Link } from 'react-router-dom';
+import { useNavigate } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { motion } from 'framer-motion';
 import PageHeader from '../../components/shared/PageHeader';
 
 const SpecializedSolutions = () => {
     const { t } = useTranslation();
+    const navigate = useNavigate();
+
+    const handleContactClick = () => {
+        navigate('/');
+        setTimeout(() => {
+            const element = document.querySelector('#contact');
+            if (element) {
+                element.scrollIntoView({ behavior: 'smooth' });
+            }
+        }, 100);
+    };
 
     const solutions = [
         {
@@ -125,9 +136,9 @@ const SpecializedSolutions = () => {
                     <p className="text-xl mb-8 text-gray-600 dark:text-gray-300">
                         {t('featuresPage.solutions.cta.subtitle')}
                     </p>
-                    <Link to="/" className="btn-primary inline-block">
+                    <button onClick={handleContactClick} className="btn-primary inline-block">
                         {t('common.contactUs')}
-                    </Link>
+                    </button>
                 </motion.div>
             </div>
         </div>

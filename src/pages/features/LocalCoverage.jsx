@@ -2,10 +2,21 @@ import { motion } from 'framer-motion';
 import { useTranslation } from 'react-i18next';
 import PageHeader from '../../components/shared/PageHeader';
 import ScrollToTop from '../../components/shared/ScrollToTop';
-import { Link } from 'react-router-dom';
+import { useNavigate } from 'react-router-dom';
 
 const LocalCoverage = () => {
     const { t } = useTranslation();
+    const navigate = useNavigate();
+
+    const handleContactClick = () => {
+        navigate('/');
+        setTimeout(() => {
+            const element = document.querySelector('#contact');
+            if (element) {
+                element.scrollIntoView({ behavior: 'smooth' });
+            }
+        }, 100);
+    };
 
     const networkStats = [
         {
@@ -19,7 +30,7 @@ const LocalCoverage = () => {
             label: t('featuresPage.network.stats.airportsLabel')
         },
         {
-            icon: '/images/local_coverage_governorates_icon.png',
+            icon: '/images/nationwide_coverage_icon.png',
             number: t('featuresPage.network.stats.ports'),
             label: t('featuresPage.network.stats.portsLabel')
         },
@@ -158,9 +169,9 @@ const LocalCoverage = () => {
                     <p className="text-xl mb-8 text-gray-600 dark:text-gray-300">
                         {t('featuresPage.network.cta.subtitle')}
                     </p>
-                    <Link to="/" className="btn-primary inline-block">
+                    <button onClick={handleContactClick} className="btn-primary inline-block">
                         {t('common.contactUs')}
-                    </Link>
+                    </button>
                 </motion.div>
             </div>
         </div>

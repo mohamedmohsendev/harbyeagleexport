@@ -2,10 +2,21 @@ import { motion } from 'framer-motion';
 import { useTranslation } from 'react-i18next';
 import PageHeader from '../../components/shared/PageHeader';
 import ScrollToTop from '../../components/shared/ScrollToTop';
-import { Link } from 'react-router-dom';
+import { useNavigate } from 'react-router-dom';
 
 const CustomerSupport = () => {
     const { t } = useTranslation();
+    const navigate = useNavigate();
+
+    const handleContactClick = () => {
+        navigate('/');
+        setTimeout(() => {
+            const element = document.querySelector('#contact');
+            if (element) {
+                element.scrollIntoView({ behavior: 'smooth' });
+            }
+        }, 100);
+    };
 
     const supportChannels = [
         {
@@ -32,32 +43,32 @@ const CustomerSupport = () => {
 
     const features = [
         {
-            icon: '/images/support_24_7_icon_1769357593875.png',
+            icon: '/images/support_24_7_icon.png',
             title: t('featuresPage.support.features.available.title'),
             desc: t('featuresPage.support.features.available.desc')
         },
         {
-            icon: '🌐',
+            icon: '/images/multilingual_support_icon.png',
             title: t('featuresPage.support.features.multilingual.title'),
             desc: t('featuresPage.support.features.multilingual.desc')
         },
         {
-            icon: '👨‍💼',
+            icon: '/images/expert_team_icon.png',
             title: t('featuresPage.support.features.expert.title'),
             desc: t('featuresPage.support.features.expert.desc')
         },
         {
-            icon: '⚡',
+            icon: '/images/quick_response_icon.png',
             title: t('featuresPage.support.features.fast.title'),
             desc: t('featuresPage.support.features.fast.desc')
         },
         {
-            icon: '📊',
+            icon: '/images/shipment_tracking_icon.png',
             title: t('featuresPage.support.features.tracking.title'),
             desc: t('featuresPage.support.features.tracking.desc')
         },
         {
-            icon: '🎯',
+            icon: '/images/account_manager_icon.png',
             title: t('featuresPage.support.features.dedicated.title'),
             desc: t('featuresPage.support.features.dedicated.desc')
         }
@@ -171,9 +182,9 @@ const CustomerSupport = () => {
                     <p className="text-xl mb-8 opacity-90">
                         {t('featuresPage.support.cta.subtitle')}
                     </p>
-                    <Link to="/" className="bg-white text-primary-500 px-8 py-3 rounded-lg font-bold hover:bg-gray-100 transition-colors inline-block">
+                    <button onClick={handleContactClick} className="bg-white text-primary-500 px-8 py-3 rounded-lg font-bold hover:bg-gray-100 transition-colors inline-block">
                         {t('common.contactUs')}
-                    </Link>
+                    </button>
                 </motion.div>
             </div>
         </div>
