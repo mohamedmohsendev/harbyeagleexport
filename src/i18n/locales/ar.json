@@ -296,10 +296,26 @@
             }
         },
         "stats": {
+            "experience": {
+                "value": "+10",
+                "label": "سنوات من الخبرة"
+            },
+            "clients": {
+                "value": "+1000",
+                "label": "عميل سعيد"
+            },
+            "countries": {
+                "value": "+27",
+                "label": "محافظة في الجمهورية"
+            },
+            "shipments": {
+                "value": "+10000",
+                "label": "شحنة ناجحة"
+            },
             "years": "سنوات من الخبرة",
-            "clients": "عميل سعيد",
-            "countries": "محافظة في الجمهورية",
-            "shipments": "شحنة ناجحة"
+            "clientsLabel": "عميل سعيد",
+            "countriesLabel": "محافظة في الجمهورية",
+            "shipmentsLabel": "شحنة ناجحة"
         },
         "timeline": {
             "title": "رحلتنا",

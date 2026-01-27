@@ -16,9 +16,9 @@ const AboutUsPage = () => {
 
     const stats = [
         { number: '10+', labelKey: 'aboutPage.stats.years' },
-        { number: '500+', labelKey: 'aboutPage.stats.clients' },
-        { number: '50+', labelKey: 'aboutPage.stats.countries' },
-        { number: '10000+', labelKey: 'aboutPage.stats.shipments' }
+        { number: '1000+', labelKey: 'aboutPage.stats.clientsLabel' },
+        { number: '50+', labelKey: 'aboutPage.stats.countriesLabel' },
+        { number: '10000+', labelKey: 'aboutPage.stats.shipmentsLabel' }
     ];
 
     const milestones = [

@@ -276,10 +276,26 @@
             }
         },
         "stats": {
+            "experience": {
+                "value": "10+",
+                "label": "Years of Experience"
+            },
+            "clients": {
+                "value": "1000+",
+                "label": "Happy Clients"
+            },
+            "countries": {
+                "value": "50+",
+                "label": "Countries Served"
+            },
+            "shipments": {
+                "value": "10000+",
+                "label": "Successful Shipments"
+            },
             "years": "Years of Experience",
-            "clients": "Happy Clients",
-            "countries": "Countries Served",
-            "shipments": "Successful Shipments"
+            "clientsLabel": "Happy Clients",
+            "countriesLabel": "Countries Served",
+            "shipmentsLabel": "Successful Shipments"
         }
     },
     "servicesPage": {
