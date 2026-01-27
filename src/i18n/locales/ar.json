@@ -299,23 +299,7 @@
             "years": "سنوات من الخبرة",
             "clients": "عميل سعيد",
             "countries": "محافظة في الجمهورية",
-            "shipments": "شحنة ناجحة",
-            "experience": {
-                "value": "+10",
-                "label": "سنوات من الخبرة"
-            },
-            "clients_obj": {
-                "value": "+1000",
-                "label": "عميل سعيد"
-            },
-            "countries_obj": {
-                "value": "+27",
-                "label": "محافظة في الجمهورية"
-            },
-            "shipments_obj": {
-                "value": "+10000",
-                "label": "شحنة ناجحة"
-            }
+            "shipments": "شحنة ناجحة"
         },
         "timeline": {
             "title": "رحلتنا",

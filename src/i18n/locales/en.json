@@ -279,23 +279,7 @@
             "years": "Years of Experience",
             "clients": "Happy Clients",
             "countries": "Countries Served",
-            "shipments": "Successful Shipments",
-            "experience": {
-                "value": "10+",
-                "label": "Years of Experience"
-            },
-            "clients_obj": {
-                "value": "1000+",
-                "label": "Happy Clients"
-            },
-            "countries_obj": {
-                "value": "50+",
-                "label": "Countries Served"
-            },
-            "shipments_obj": {
-                "value": "10000+",
-                "label": "Successful Shipments"
-            }
+            "shipments": "Successful Shipments"
         }
     },
     "servicesPage": {
