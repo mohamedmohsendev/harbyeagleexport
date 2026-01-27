@@ -1,4 +1,4 @@
-import { Routes, Route, Link, useLocation, Navigate } from 'react-router-dom';
+import { Routes, Route, Link, useLocation, Navigate, useNavigate } from 'react-router-dom';
 import { useState, useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 import { motion, AnimatePresence } from 'framer-motion';
@@ -17,6 +17,7 @@ import { getVisitorStats } from '../../api/visits';
 // Dashboard Pages (we'll create simple placeholders)
 const DashboardHome = () => {
     const { t, i18n } = useTranslation();
+    const navigate = useNavigate();
     const [stats, setStats] = useState([
         { label: 'المنتجات', value: '0', icon: '📦', color: 'from-blue-500 to-blue-600' },
         { label: 'الفئات', value: '0', icon: '📁', color: 'from-green-500 to-green-600' },
@@ -97,14 +98,14 @@ const DashboardHome = () => {
                     </h2>
                     <div className="grid grid-cols-2 gap-3">
                         <button
-                            onClick={() => navigate('/admin/products')}
+                            onClick={() => navigate('/admin/products/new')}
                             className="p-4 bg-yellow-100 dark:bg-yellow-900/30 rounded-lg hover:bg-yellow-200 dark:hover:bg-yellow-900/50 transition-colors"
                         >
                             <div className="text-2xl mb-2">➕</div>
                             <div className="text-sm font-semibold text-dark-900 dark:text-white">{i18n.language === 'ar' ? 'إضافة منتج' : 'Add Product'}</div>
                         </button>
                         <button
-                            onClick={() => navigate('/admin/categories')}
+                            onClick={() => navigate('/admin/categories/new')}
                             className="p-4 bg-blue-100 dark:bg-blue-900/30 rounded-lg hover:bg-blue-200 dark:hover:bg-blue-900/50 transition-colors"
                         >
                             <div className="text-2xl mb-2">📝</div>

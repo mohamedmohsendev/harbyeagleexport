@@ -54,13 +54,14 @@ const ProductForm = () => {
         setLoading(true);
         const result = await getProduct(id);
         if (result.success) {
+            const productData = result.data;
             setFormData({
-                ...result.data,
-                specifications: result.data.specifications || [],
-                benefits: result.data.benefits || [],
-                export_info: result.data.export_info || [],
-                gallery_images: result.data.gallery_images || [],
-                gallery_videos: result.data.gallery_videos || []
+                ...productData,
+                specifications: Array.isArray(productData.specifications) ? productData.specifications : [],
+                benefits: Array.isArray(productData.benefits) ? productData.benefits : [],
+                export_info: Array.isArray(productData.export_info) ? productData.export_info : [],
+                gallery_images: Array.isArray(productData.gallery_images) ? productData.gallery_images : [],
+                gallery_videos: Array.isArray(productData.gallery_videos) ? productData.gallery_videos : []
             });
         } else {
             setError(result.error);
@@ -376,7 +377,11 @@ const ProductForm = () => {
 
                         {/* Gallery Images */}
                         <MediaUploader
-                            media={formData.gallery_images.map(url => ({ url, isUrl: true, name: url.split('/').pop() }))}
+                            media={(Array.isArray(formData.gallery_images) ? formData.gallery_images : []).map(url => ({ 
+                                url, 
+                                isUrl: true, 
+                                name: url.split('/').pop() 
+                            }))}
                             onChange={(media) => {
                                 const urls = media.map(item => item.url);
                                 setFormData(prev => ({ ...prev, gallery_images: urls }));
@@ -388,7 +393,12 @@ const ProductForm = () => {
 
                         {/* Gallery Videos */}
                         <MediaUploader
-                            media={formData.gallery_videos.map(url => ({ url, isUrl: true, name: url.split('/').pop(), type: 'video/url' }))}
+                            media={(Array.isArray(formData.gallery_videos) ? formData.gallery_videos : []).map(url => ({ 
+                                url, 
+                                isUrl: true, 
+                                name: url.split('/').pop(), 
+                                type: 'video/url' 
+                            }))}
                             onChange={(media) => {
                                 const urls = media.map(item => item.url);
                                 setFormData(prev => ({ ...prev, gallery_videos: urls }));

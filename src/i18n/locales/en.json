@@ -1254,6 +1254,9 @@
         }
     },
     "admin": {
+        "back": "Back",
+        "save": "Save",
+        "cancel": "Cancel",
         "signin": {
             "title": "Admin Sign In",
             "subtitle": "Enter your credentials to access the dashboard",
