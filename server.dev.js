@@ -17,6 +17,10 @@ const PORT = 3002;
 app.use(cors());
 app.use(express.json());
 
+// Serve static files from public directory (for uploaded images)
+app.use(express.static(join(__dirname, 'public')));
+console.log('📁 Static files served from:', join(__dirname, 'public'));
+
 // Debug middleware - log all requests
 app.use((req, res, next) => {
     if (req.url.includes('/api/products')) {

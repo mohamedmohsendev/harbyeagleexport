@@ -51,8 +51,8 @@ const Header = () => {
     const navLinks = [
         { key: 'home', href: '/', section: '#home' },
         { key: 'about', href: '/about', section: '#about' },
-        { key: 'services', href: '/services', section: '#services' },
         { key: 'products', href: '/products', section: '#products' },
+        { key: 'services', href: '/services', section: '#services' },
         { key: 'contact', href: '/', section: '#contact' },
     ];
 
